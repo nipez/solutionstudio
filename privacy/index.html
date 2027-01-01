@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy — Solution Studio</title>
+<title>Privacy | Solution Studio</title>
+<meta name="description" content="Privacy policy for Solution Studio inquiries and website analytics.">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://solutionstud.io/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://solutionstud.io/privacy/">
+<meta property="og:title" content="Privacy | Solution Studio">
+<meta property="og:description" content="Privacy policy for Solution Studio inquiries and website analytics.">
+<meta property="og:image" content="https://solutionstud.io/assets/og-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://solutionstud.io/assets/og-home.jpg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JN6BXF06C4"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,31 +23,39 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/logo.png">
 <link rel="stylesheet" href="/assets/site-chrome.css">
+<link rel="stylesheet" href="/assets/site-design.css">
 <style>
-:root{--ink:#101114;--body-c:#383B40;--muted:#5C5F64;--line:#E1E1DE;--teal:#137F8B}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,sans-serif;font-size:18px;line-height:1.65;color:var(--body-c);background:#fff;-webkit-font-smoothing:antialiased}
-.wrap{width:min(720px,calc(100% - 3rem));margin-inline:auto;padding:2.5rem 0 5rem}
-a{color:var(--teal)}
-h1{font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(2rem,8vw,2.4rem);letter-spacing:-.04em;color:var(--ink)}
-h2{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:-.02em;color:var(--ink);margin-top:2.25rem}
-p{margin-top:1rem;max-width:620px}
-small{display:block;margin-top:3rem;color:var(--muted);font-size:.9rem}
-@media (max-width:480px){
-  body{font-size:16.5px}
-  .wrap{width:calc(100% - 2.5rem);padding:2rem 0 4rem}
+:root{
+  --ink:#101114;--body-c:#3A3E46;--muted:#5C6068;--line:#DDDDDA;--teal:#137F8B;--paper:#F5F5F3;
+  --font-display:'Inter Tight','Inter',system-ui,sans-serif;--font-body:'Inter',system-ui,sans-serif;
 }
+body{font-family:var(--font-body);background:var(--paper)}
+.privacy{
+  width:min(720px,calc(100% - 2.5rem));margin:clamp(2rem,5vw,3.25rem) auto clamp(4rem,8vw,5.5rem);
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(1.75rem,4vw,2.5rem);
+}
+.privacy__kick{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:.85rem}
+a{color:var(--teal)}
+h1{font-family:var(--font-display);font-weight:750;font-size:clamp(2rem,5vw,2.4rem);letter-spacing:-.035em;color:var(--ink);line-height:1.1}
+h2{font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:-.02em;color:var(--ink);margin-top:1.75rem}
+p{margin-top:.75rem;max-width:38rem}
+.privacy__foot{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between;margin-top:2.5rem;padding-top:1.15rem;border-top:1px solid var(--line)}
+.privacy__foot small{color:var(--muted);font-size:.9rem}
+.privacy__foot a{font-weight:600;text-decoration:none}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <!-- SITE_NAV_START -->
 <header class="site-hdr" id="siteHdr">
   <div class="site-hdr__inner">
-    <a class="site-hdr__brand" href="/"><img src="/assets/logo.png" alt=""><span>Solution Studio</span></a>
+    <a class="site-hdr__brand" href="/"><img src="/assets/logo.png" alt="Solution Studio"><span>Solution Studio</span></a>
     <ul class="site-hdr__nav">
-      <li><a href="/#work">Work</a></li>
+      <li><a href="/#offer">Work</a></li>
       <li><a href="/ai/">For business</a></li>
       <li><a href="/serviceai/">For trades</a></li>
       <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -53,13 +70,13 @@ small{display:block;margin-top:3rem;color:var(--muted);font-size:.9rem}
 
 <div class="site-mnav" id="siteMnav" aria-hidden="true">
   <div class="site-mnav__top">
-    <a class="site-mnav__brand" href="/"><img src="/assets/logo.png" alt=""><span>Solution Studio</span></a>
+    <a class="site-mnav__brand" href="/"><img src="/assets/logo.png" alt="Solution Studio"><span>Solution Studio</span></a>
     <button class="site-mnav__close" id="siteMnavClose" type="button" aria-label="Close menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <ul class="site-mnav__links">
-    <li><a href="/#work">Work</a></li>
+    <li><a href="/#offer">Work</a></li>
     <li><a href="/ai/">For business</a></li>
     <li><a href="/serviceai/">For trades</a></li>
     <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -68,22 +85,27 @@ small{display:block;margin-top:3rem;color:var(--muted);font-size:.9rem}
   <a class="site-mnav__cta" href="/#contact">Let's Build Together</a>
 </div>
 <!-- SITE_NAV_END -->
-
-<div class="wrap">
-  <h1>Privacy</h1>
-  <p>Solution Studio keeps this simple: this website collects as little as possible.</p>
-  <h2>Analytics</h2>
-  <p>This site uses Google Analytics to understand aggregate traffic — pages visited, general location, and device type. No personally identifying profile is built or sold. You can block analytics with standard browser tools and the site works fine.</p>
-  <h2>Email</h2>
-  <p>If you email <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a>, the message is used only to respond to you. Addresses are never sold or added to lists without consent.</p>
-  <h2>Contact forms</h2>
-  <p>When you submit a form on this site, the details you provide are used only to follow up on your inquiry.</p>
-  <h2>Cookies</h2>
-  <p>Only the cookies Google Analytics sets for measurement. No advertising or cross-site tracking cookies are set by this site.</p>
-  <h2>Questions</h2>
-  <p>Email <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a>.</p>
-  <small>&copy; 2026 Solution Studio</small>
-</div>
+<main id="main">
+  <article class="privacy">
+    <div class="privacy__kick">Solution Studio</div>
+    <h1>Privacy</h1>
+    <p>This site collects as little as possible.</p>
+    <h2>Analytics</h2>
+    <p>Google Analytics measures aggregate traffic. No advertising profiles are built or sold.</p>
+    <h2>Email</h2>
+    <p>Messages to <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a> are used only to respond.</p>
+    <h2>Contact forms</h2>
+    <p>Form details are used only to follow up on your inquiry.</p>
+    <h2>Cookies</h2>
+    <p>Only Google Analytics measurement cookies. No ad or cross-site tracking cookies from this site.</p>
+    <h2>Questions</h2>
+    <p>Email <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a>.</p>
+    <div class="privacy__foot">
+      <small>&copy; 2026 Solution Studio</small>
+      <a href="/">Back to home</a>
+    </div>
+  </article>
+</main>
 <script src="/assets/site-chrome.js"></script>
 </body>
 </html>

@@ -2,10 +2,11 @@
   "name": "solutionstudio",
   "private": true,
   "version": "1.0.0",
-  "description": "Solution Studio — static site for Cloudflare Pages",
+  "description": "Solution Studio : static site for Cloudflare Pages",
   "scripts": {
     "dev": "npx --yes serve . -l 3000",
     "preview": "npx --yes wrangler pages dev .",
-    "apply-chrome": "node scripts/apply-site-chrome.mjs"
+    "apply-chrome": "node scripts/apply-site-chrome.mjs",
+    "upgrade-design": "node scripts/upgrade-design.mjs"
   }
 }

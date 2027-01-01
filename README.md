@@ -11,6 +11,16 @@ Static site for [solutionstud.io](https://solutionstud.io), deployed on **Cloudf
 | `/nonprofitai/` | Practical AI for nonprofits |
 | `/privacy/` | Privacy policy |
 
+## Design system
+
+Shared chrome and design tokens live in:
+
+- `partials/site-nav.html` — single source of truth for the nav (reapply with `npm run apply-chrome`)
+- `assets/site-chrome.css` / `assets/site-chrome.js` — header + mobile menu
+- `assets/site-design.css` — shared type, color, spacing, buttons, focus/skip-link
+
+Page HTML keeps section content and page-local layout CSS. Type: Inter Tight (display) + Inter (body).
+
 ## Local development (Cursor)
 
 ```bash
@@ -23,6 +33,12 @@ Optional Cloudflare-local preview:
 
 ```bash
 npm run preview
+```
+
+After editing the shared nav partial:
+
+```bash
+npm run apply-chrome
 ```
 
 ## Deploy via GitHub → Cloudflare Pages

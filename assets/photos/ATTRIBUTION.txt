@@ -1,0 +1,4 @@
+Unsplash License (https://unsplash.com/license) : free to use commercially, no permission required.
+- office.jpg/webp: https://unsplash.com/photos/photo-1497366216548-37526070297c (Nastuh Abootalebi)
+- trades.jpg/webp: https://unsplash.com/photos/photo-1581094794329-c8112a89af12
+- meeting.jpg/webp: https://unsplash.com/photos/photo-1556761175-5973dc0f32e7
