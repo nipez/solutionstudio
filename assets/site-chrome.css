@@ -1,18 +1,18 @@
 /* Shared site chrome — keep in sync with partials/site-nav.html */
 :root{
   --site-hdr-h:76px;
-  --site-ink:#0C0F14;
+  --site-ink:#101114;
   --site-line-dark:rgba(255,255,255,.12);
   --site-r:6px;
-  --site-teal:#0E7A84;
-  --site-teal-bright:#2BB8C4;
-  --font-display:'Syne',system-ui,sans-serif;
-  --font-body:'DM Sans',system-ui,sans-serif;
+  --site-teal:#137F8B;
+  --site-teal-bright:#2FB3BF;
+  --font-display:'Inter Tight','Inter',system-ui,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
 }
 .site-hdr{
   position:fixed;top:0;left:0;right:0;height:var(--site-hdr-h);z-index:60;
   display:flex;align-items:center;
-  background:rgba(12,15,20,.94);
+  background:rgba(16,17,20,.94);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-bottom:1px solid var(--site-line-dark);
 }
@@ -21,12 +21,12 @@
   transition:background .3s ease,backdrop-filter .3s ease,border-color .3s ease;
 }
 .site-hdr--over-hero.is-scrolled{
-  background:rgba(12,15,20,.9);
+  background:rgba(16,17,20,.9);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-bottom-color:var(--site-line-dark);
 }
 .site-hdr__inner{
-  width:min(1180px,calc(100% - 2.5rem));margin-inline:auto;
+  width:min(1120px,calc(100% - 2.5rem));margin-inline:auto;
   display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
 }
 .site-hdr__brand{display:inline-flex;align-items:center;gap:.7rem;color:#fff;flex-shrink:0;text-decoration:none}
@@ -39,21 +39,15 @@
 .site-hdr__nav a{
   color:rgba(255,255,255,.78);font-family:var(--font-body);
   font-size:.9rem;font-weight:500;text-decoration:none;
-  transition:color .2s;white-space:nowrap;position:relative;
+  transition:color .2s;white-space:nowrap;
 }
 .site-hdr__nav a:hover{color:#fff}
-.site-hdr__nav a:not(.site-hdr__cta)::after{
-  content:'';position:absolute;left:0;right:0;bottom:-6px;height:2px;
-  background:var(--site-teal-bright);transform:scaleX(0);transform-origin:left;
-  transition:transform .2s ease;
-}
-.site-hdr__nav a:not(.site-hdr__cta):hover::after{transform:scaleX(1)}
 .site-hdr__cta{
   display:inline-flex;align-items:center;min-height:2.55rem;padding:.55rem 1.15rem;
   background:#fff;color:var(--site-ink) !important;font-weight:600;font-size:.92rem;
   border-radius:var(--site-r);margin-left:.35rem;
 }
-.site-hdr__cta:hover{background:#E4E6E1}
+.site-hdr__cta:hover{background:#E8E8E5}
 .site-hdr__burger{
   display:none;width:2.75rem;height:2.75rem;place-items:center;color:#fff;
   background:none;border:0;cursor:pointer;padding:0;border-radius:var(--site-r);

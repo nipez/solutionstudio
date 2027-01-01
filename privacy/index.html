@@ -14,37 +14,29 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <link rel="stylesheet" href="/assets/site-chrome.css">
 <link rel="stylesheet" href="/assets/site-design.css">
 <style>
 :root{
-  --ink:#0C0F14;--body-c:#3A3F48;--muted:#5C626C;--line:#D7DAD4;--teal:#0E7A84;--paper:#F2F3F0;
-  --font-display:'Syne',system-ui,sans-serif;--font-body:'DM Sans',system-ui,sans-serif;
+  --ink:#101114;--body-c:#3A3E46;--muted:#5C6068;--line:#DDDDDA;--teal:#137F8B;--paper:#F5F5F3;
+  --font-display:'Inter Tight','Inter',system-ui,sans-serif;--font-body:'Inter',system-ui,sans-serif;
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-body);font-size:17.5px;line-height:1.65;color:var(--body-c);background:var(--paper);-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-body);background:var(--paper)}
 .privacy{
-  width:min(720px,calc(100% - 2.5rem));margin:clamp(2rem,5vw,3.5rem) auto clamp(4rem,8vw,6rem);
-  background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(1.75rem,4vw,2.75rem);
+  width:min(720px,calc(100% - 2.5rem));margin:clamp(2rem,5vw,3.25rem) auto clamp(4rem,8vw,5.5rem);
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(1.75rem,4vw,2.5rem);
 }
-.privacy__kick{
-  font-family:'DM Mono',ui-monospace,monospace;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--teal);font-weight:500;margin-bottom:.85rem;
-}
+.privacy__kick{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:.85rem}
 a{color:var(--teal)}
-h1{font-family:var(--font-display);font-weight:750;font-size:clamp(2rem,6vw,2.5rem);letter-spacing:-.035em;color:var(--ink);line-height:1.1}
-h2{font-family:var(--font-display);font-weight:700;font-size:1.2rem;letter-spacing:-.02em;color:var(--ink);margin-top:2rem}
-p{margin-top:.85rem;max-width:38rem}
-.privacy__foot{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between;margin-top:2.75rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+h1{font-family:var(--font-display);font-weight:750;font-size:clamp(2rem,5vw,2.4rem);letter-spacing:-.035em;color:var(--ink);line-height:1.1}
+h2{font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:-.02em;color:var(--ink);margin-top:1.75rem}
+p{margin-top:.75rem;max-width:38rem}
+.privacy__foot{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between;margin-top:2.5rem;padding-top:1.15rem;border-top:1px solid var(--line)}
 .privacy__foot small{color:var(--muted);font-size:.9rem}
 .privacy__foot a{font-weight:600;text-decoration:none}
-.privacy__foot a:hover{text-decoration:underline}
-@media (max-width:480px){
-  body{font-size:16.5px}
-}
 </style>
 </head>
 <body>
@@ -54,7 +46,7 @@ p{margin-top:.85rem;max-width:38rem}
   <div class="site-hdr__inner">
     <a class="site-hdr__brand" href="/"><img src="/assets/logo.png" alt="Solution Studio"><span>Solution Studio</span></a>
     <ul class="site-hdr__nav">
-      <li><a href="/#work">Work</a></li>
+      <li><a href="/#offer">Work</a></li>
       <li><a href="/ai/">For business</a></li>
       <li><a href="/serviceai/">For trades</a></li>
       <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -75,7 +67,7 @@ p{margin-top:.85rem;max-width:38rem}
     </button>
   </div>
   <ul class="site-mnav__links">
-    <li><a href="/#work">Work</a></li>
+    <li><a href="/#offer">Work</a></li>
     <li><a href="/ai/">For business</a></li>
     <li><a href="/serviceai/">For trades</a></li>
     <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -88,15 +80,15 @@ p{margin-top:.85rem;max-width:38rem}
   <article class="privacy">
     <div class="privacy__kick">Solution Studio</div>
     <h1>Privacy</h1>
-    <p>Solution Studio keeps this simple: this website collects as little as possible.</p>
+    <p>This site collects as little as possible.</p>
     <h2>Analytics</h2>
-    <p>This site uses Google Analytics to understand aggregate traffic — pages visited, general location, and device type. No personally identifying profile is built or sold. You can block analytics with standard browser tools and the site works fine.</p>
+    <p>Google Analytics measures aggregate traffic. No advertising profiles are built or sold.</p>
     <h2>Email</h2>
-    <p>If you email <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a>, the message is used only to respond to you. Addresses are never sold or added to lists without consent.</p>
+    <p>Messages to <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a> are used only to respond.</p>
     <h2>Contact forms</h2>
-    <p>When you submit a form on this site, the details you provide are used only to follow up on your inquiry.</p>
+    <p>Form details are used only to follow up on your inquiry.</p>
     <h2>Cookies</h2>
-    <p>Only the cookies Google Analytics sets for measurement. No advertising or cross-site tracking cookies are set by this site.</p>
+    <p>Only Google Analytics measurement cookies. No ad or cross-site tracking cookies from this site.</p>
     <h2>Questions</h2>
     <p>Email <a href="mailto:hello@solutionstud.io">hello@solutionstud.io</a>.</p>
     <div class="privacy__foot">

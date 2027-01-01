@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solution Studio — Advisory and build practice of Nick Perez</title>
-<meta name="description" content="Solution Studio is the independent advisory and build practice of Nick Perez. Revenue strategy, AI applications, custom software, and fractional leadership — connected into systems that grow businesses.">
+<title>Solution Studio — AI, software, and growth systems for businesses</title>
+<meta name="description" content="Solution Studio helps founders and owners connect revenue, AI, and software into systems that grow the business. Led directly by Nick Perez.">
 <link rel="canonical" href="https://solutionstud.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solutionstud.io/">
-<meta property="og:title" content="Solution Studio — Advisory and build practice of Nick Perez">
-<meta property="og:description" content="Revenue strategy, AI applications, custom software, and fractional leadership — connected into systems that grow businesses.">
+<meta property="og:title" content="Solution Studio — AI, software, and growth systems">
+<meta property="og:description" content="Practical AI and custom software for businesses, trades, and nonprofits — built directly with Nick Perez.">
 <meta property="og:image" content="https://solutionstud.io/assets/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
@@ -28,608 +28,140 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site-chrome.css">
 <link rel="stylesheet" href="assets/site-design.css">
 <style>
 :root{
-  --white:#FFFFFF;
-  --paper:#F2F3F0;
-  --gray:#E4E6E1;
-  --ink:#0C0F14;
-  --body-c:#3A3F48;
-  --muted:#5C626C;
-  --faint:#8A909A;
-  --line:#D7DAD4;
-  --line-dark:rgba(255,255,255,.12);
-  --teal:#0E7A84;
-  --teal-bright:#2BB8C4;
-  --teal-dim:rgba(14,122,132,.1);
-  --amber:#B45309;
-  --header-h:76px;
-  --r:6px;
-  --font-display:'Syne',system-ui,sans-serif;
-  --font-body:'DM Sans',system-ui,sans-serif;
+  --font-display:'Inter Tight','Inter',system-ui,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{
-  font-family:var(--font-body);font-size:18px;line-height:1.6;
-  color:var(--body-c);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-h1,h2,h3,h4{font-family:var(--font-display);color:var(--ink)}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-img{display:block;max-width:100%}
-.wrap{width:min(1180px,calc(100% - 2.5rem));margin-inline:auto}
+body{font-family:var(--font-body)}
+h1,h2,h3,h4{font-family:var(--font-display)}
 
-/* header moved to site-chrome.css */
-/* ============ HERO ============ */
 .hero{
   position:relative;background:var(--ink);overflow:hidden;
-  padding-top:calc(var(--header-h) + 48px);
-  min-height:min(88vh,820px);display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:min(78vh,680px);display:flex;align-items:flex-end;
+  padding:calc(var(--header-h) + 2.75rem) 0 3.5rem;
 }
-.hero__media{position:absolute;inset:0;background-size:cover;background-position:center 40%;transform:scale(1.02)}
-.hero__media::before{
-  content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:
-    radial-gradient(ellipse 55% 45% at 78% 18%, rgba(43,184,196,.28), transparent 60%),
-    radial-gradient(ellipse 40% 35% at 12% 78%, rgba(14,122,132,.2), transparent 55%);
-}
+.hero__media{position:absolute;inset:0;background-size:cover;background-position:center 40%}
 .hero__media::after{
-  content:'';position:absolute;inset:0;z-index:1;
-  background:linear-gradient(105deg,rgba(8,10,12,.88) 0%,rgba(8,10,12,.62) 42%,rgba(8,10,12,.45) 68%,rgba(8,10,12,.78) 100%),
-              linear-gradient(180deg,rgba(8,10,12,.55) 0%,rgba(8,10,12,.2) 35%,rgba(8,10,12,.88) 100%);
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(105deg,rgba(8,10,12,.9) 0%,rgba(8,10,12,.55) 48%,rgba(8,10,12,.72) 100%),
+              linear-gradient(180deg,rgba(8,10,12,.45) 0%,transparent 40%,rgba(8,10,12,.85) 100%);
 }
-.hero__grid{
-  position:relative;z-index:2;width:min(1180px,calc(100% - 2.5rem));margin-inline:auto;
-  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);
-  gap:clamp(1.5rem,4vw,3rem);align-items:end;
-  padding-bottom:clamp(2.75rem,6vh,4.25rem);
-}
-.hero__brandmark{
-  display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;margin-bottom:1.25rem;
-  opacity:0;animation:up .7s ease forwards .05s;
-}
-.hero__brandmark span{
-  font-family:var(--font-display);font-weight:750;font-size:clamp(1.35rem,2.4vw,1.75rem);
-  letter-spacing:-.03em;color:#fff;
-}
-.hero__brandmark small{
-  font-family:'DM Mono',ui-monospace,monospace;font-size:.72rem;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--teal-bright);font-weight:500;
+.hero__content{position:relative;z-index:2;width:var(--wrap);margin-inline:auto}
+.hero__brand{
+  font-family:var(--font-display);font-weight:700;font-size:clamp(1.15rem,1.8vw,1.35rem);
+  color:#fff;letter-spacing:-.02em;margin-bottom:1.1rem;
+  opacity:0;animation:ss-up .65s ease forwards .05s;
 }
 .hero__title{
-  font-weight:800;font-size:clamp(2.55rem,5.8vw,4.85rem);
-  line-height:1.02;letter-spacing:-.035em;color:#fff;max-width:13ch;text-wrap:balance;
-  opacity:0;animation:up .7s ease forwards .12s;
+  font-size:clamp(2.35rem,5.5vw,4rem);line-height:1.05;letter-spacing:-.035em;color:#fff;
+  max-width:18ch;text-wrap:balance;opacity:0;animation:ss-up .65s ease forwards .12s;
 }
 .hero__sub{
-  margin-top:1.35rem;max-width:34rem;font-size:clamp(1.08rem,1.6vw,1.22rem);line-height:1.6;
-  color:rgba(255,255,255,.86);text-wrap:pretty;
-  opacity:0;animation:up .7s ease forwards .28s;
+  margin-top:1.15rem;font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.55;
+  color:rgba(255,255,255,.86);max-width:34rem;text-wrap:pretty;
+  opacity:0;animation:ss-up .65s ease forwards .24s;
 }
-.hero__actions{margin-top:1.85rem;display:flex;flex-wrap:wrap;gap:.75rem;opacity:0;animation:up .7s ease forwards .44s}
-.hero__visual{
-  opacity:0;animation:up .8s ease forwards .35s;
-  justify-self:end;width:min(100%,420px);
+.hero__actions{margin-top:1.75rem;opacity:0;animation:ss-up .65s ease forwards .36s}
+
+.offer-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;
 }
-.hero__visual img,.hero__visual object,.hero__visual svg{width:100%;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
-  min-height:3.15rem;padding:.85rem 1.5rem;border-radius:var(--r);
-  font-size:1rem;font-weight:600;transition:background .2s,border-color .2s,color .2s,transform .2s;
+.offer{
+  display:flex;flex-direction:column;gap:.85rem;padding:1.45rem 1.35rem 1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  text-decoration:none;transition:border-color .2s,transform .2s;
+  min-height:100%;
 }
-.btn:hover{transform:translateY(-1px)}
-.btn-white{background:#fff;color:var(--ink)}
-.btn-white:hover{background:var(--gray)}
-.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
-.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-dark:hover{background:#000}
-.btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.btn-line:hover{background:var(--ink);color:#fff}
-
-/* ============ CRED STRIP ============ */
-.cred{background:var(--ink);border-top:1px solid var(--line-dark)}
-.cred__grid{
-  width:min(1180px,calc(100% - 2.5rem));margin-inline:auto;
-  display:grid;grid-template-columns:repeat(4,1fr);gap:0 1.75rem;
-  padding:1.85rem 0 2rem;
+.offer:hover{border-color:var(--ink);transform:translateY(-2px)}
+.offer__icon{
+  width:2.6rem;height:2.6rem;border-radius:8px;background:var(--teal-dim);
+  display:grid;place-items:center;color:var(--teal);
 }
-.cred__item{border-left:1px solid var(--line-dark);padding-left:1.6rem}
-.cred__item:first-child{border-left:0;padding-left:0}
-.cred__item b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.25rem;letter-spacing:-.02em;color:#fff}
-.cred__item span{display:block;margin-top:.4rem;font-size:.98rem;line-height:1.5;color:rgba(255,255,255,.62)}
+.offer__icon svg{width:1.25rem;height:1.25rem;stroke:currentColor;stroke-width:1.8;fill:none}
+.offer h3{font-size:1.15rem;letter-spacing:-.02em}
+.offer p{font-size:.98rem;color:var(--muted);line-height:1.5;margin:0}
+.offer span{margin-top:auto;font-size:.92rem;font-weight:600;color:var(--teal)}
 
-/* ============ SECTION SCAFFOLD ============ */
-.sec{padding:clamp(4.5rem,9vw,7.25rem) 0}
-.sec--paper{background:var(--paper)}
-.sec--dark{background:var(--ink)}
-.sec--dark p{color:rgba(255,255,255,.72)}
-.kick{font-family:'DM Mono',ui-monospace,monospace;font-size:.76rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem}
-.sec--dark .kick{color:var(--teal-bright)}
-.h2{font-weight:750;font-size:clamp(2rem,4.2vw,3.25rem);letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
-.sec--dark .h2{color:#fff}
-.lead{margin-top:1rem;max-width:38rem;font-size:1.12rem;line-height:1.65;color:var(--body-c);text-wrap:pretty}
-.sec--dark .lead{color:rgba(255,255,255,.7)}
-.head{margin-bottom:clamp(2.25rem,4vw,3.5rem)}
-
-/* ============ ONE OPERATOR MAP ============ */
-.pos{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,4vw,3.5rem);align-items:center}
-.pos__body p{margin-top:1.15rem;font-size:1.12rem;line-height:1.65;max-width:620px;text-wrap:pretty}
-.pos__body p strong{color:var(--ink);font-weight:600}
-.sysmap{position:relative;width:100%;max-width:700px;aspect-ratio:1.22/1;margin-inline:auto}
-.sysmap svg{position:absolute;inset:0;width:100%;height:100%}
-.sysmap svg line{stroke:rgba(19,127,139,.4);stroke-width:2}
-.sysmap svg line.hot{stroke-dasharray:4 6;animation:dash 16s linear infinite}
-.sys-center{
-  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;
-  background:var(--ink);color:#fff;padding:1.2rem 1.7rem;border-radius:var(--r);text-align:center;
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.step{padding-top:.25rem}
+.step__n{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:999px;background:var(--ink);color:#fff;
+  font-family:var(--font-display);font-weight:700;font-size:.9rem;margin-bottom:1rem;
 }
-.sys-center b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.12rem;letter-spacing:.06em}
-.sys-center span{display:block;margin-top:.2rem;font-size:.85rem;color:rgba(255,255,255,.55)}
-.sys-node{
-  position:absolute;transform:translate(-50%,-50%);z-index:1;
-  background:#fff;border:1.5px solid var(--line);border-radius:var(--r);
-  padding:.75rem 1rem;min-width:10rem;text-align:center;
-  transition:border-color .2s,box-shadow .2s;
+.step h3{font-size:1.2rem;margin-bottom:.45rem}
+.step p{color:var(--muted);font-size:1rem;line-height:1.55;margin:0}
+
+.about{
+  display:grid;grid-template-columns:auto 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
 }
-.sys-node:hover,.sys-node:focus-within{border-color:var(--teal);box-shadow:0 8px 24px rgba(16,17,20,.1);z-index:3}
-.sys-node b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.05rem;letter-spacing:-.01em;color:var(--ink)}
-.sys-node span{display:none;margin-top:.3rem;font-size:.85rem;line-height:1.45;color:var(--muted)}
-.sys-node:hover span,.sys-node:focus-within span{display:block}
-.sysmap-list{display:none;grid-template-columns:1fr;gap:.6rem}
-.sysmap-list .sys-node{position:static;transform:none;min-width:0;cursor:pointer;width:100%;text-align:left;font-family:inherit;padding:.9rem 1.05rem}
-.sysmap-list .sys-node b{font-size:1.05rem}
-.sysmap-list .sys-node span{font-size:.95rem}
-.sysmap-list .sys-node.open span{display:block}
-.sysmap-list .sys-node::after{content:'+';float:right;color:var(--teal);font-weight:600;font-size:1.1rem;line-height:1.2}
-.sysmap-list .sys-node.open::after{content:'−'}
-.sysmap-list .sys-center{position:static;transform:none;margin-bottom:.4rem}
-
-/* ============ CAPABILITIES ============ */
-.cap{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-.cap-panel{border:1px solid var(--line);background:#fff;border-radius:var(--r);overflow:hidden;transition:border-color .25s;display:flex;flex-direction:column}
-.cap-panel:hover{border-color:var(--ink)}
-.cap-body{padding:1.6rem 1.7rem 1.35rem}
-.cap-body h3{font-weight:700;font-size:1.5rem;letter-spacing:-.03em}
-.cap-body .out{margin-top:.5rem;font-size:1.05rem;line-height:1.55;color:var(--body-c);text-wrap:pretty}
-.cap-body .del{margin-top:.65rem;font-size:.92rem;line-height:1.6;color:var(--muted)}
-.cap-vis{margin-top:auto;background:var(--paper);border-top:1px solid var(--line);padding:1.2rem;overflow:hidden;position:relative;min-height:250px}
-
-/* ============ PROCESS ============ */
-.proc{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem}
-.proc::before{
-  content:'';position:absolute;top:1.6rem;left:3rem;right:3rem;height:2px;
-  background:linear-gradient(90deg,var(--teal-bright) 0%,rgba(47,179,191,.15) 100%);
-  transform:scaleX(0);transform-origin:left;transition:transform 1.6s ease;
+.about__photo{
+  width:min(180px,32vw);aspect-ratio:1;border-radius:12px;
+  background:center 18%/cover no-repeat;border:1px solid var(--line);
 }
-.proc.play::before{transform:scaleX(1)}
-.proc__step{position:relative;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.proc.play .proc__step{opacity:1;transform:none}
-.proc.play .proc__step:nth-child(1){transition-delay:.15s}
-.proc.play .proc__step:nth-child(2){transition-delay:.45s}
-.proc.play .proc__step:nth-child(3){transition-delay:.75s}
-.proc.play .proc__step:nth-child(4){transition-delay:1.05s}
-.proc.play .proc__step:nth-child(5){transition-delay:1.35s}
-.proc__num{
-  position:relative;z-index:1;width:3.2rem;height:3.2rem;border-radius:50%;
-  background:var(--ink);border:2px solid var(--teal-bright);color:var(--teal-bright);
-  display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:1.05rem;
+.about h2{margin-bottom:.75rem}
+.about p{max-width:36rem;margin:0 0 .9rem;color:var(--body-c)}
+.about p:last-of-type{margin-bottom:1.35rem}
+
+.iq{margin-top:2rem;max-width:40rem}
+.iq__fields{display:grid;gap:1rem}
+.iq__row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.iq label{display:block;font-size:.88rem;font-weight:600;color:rgba(255,255,255,.72);margin-bottom:.4rem}
+.iq input,.iq select,.iq textarea{
+  width:100%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);
+  color:#fff;border-radius:var(--r);padding:.8rem .9rem;font:inherit;
 }
-.proc__step:last-child .proc__num{background:var(--teal-bright);color:var(--ink)}
-.proc__step h3{margin-top:1.25rem;font-weight:700;font-size:1.35rem;letter-spacing:-.02em;color:#fff}
-.proc__step p{margin-top:.55rem;font-size:1rem;line-height:1.6;color:rgba(255,255,255,.68);text-wrap:pretty}
-.proc-closer{
-  margin-top:clamp(3rem,5vw,4.5rem);padding-top:2rem;border-top:1px solid var(--line-dark);
-  font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,2.8vw,2.1rem);
-  letter-spacing:-.03em;color:#fff;
-}
-.proc-closer em{font-style:normal;color:var(--teal-bright)}
-
-/* ============ WAYS TO ENGAGE ============ */
-.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;align-items:stretch}
-.way{border:1px solid var(--line);background:#fff;border-radius:var(--r);display:flex;flex-direction:column;padding:1.7rem 1.7rem 1.8rem;transition:border-color .25s}
-.way:hover{border-color:var(--ink)}
-.way--featured{background:var(--ink);border-color:var(--ink)}
-.way small.k{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-.way--featured small.k{color:var(--teal-bright)}
-.way h3{margin-top:.55rem;font-weight:700;font-size:1.5rem;letter-spacing:-.03em}
-.way--featured h3{color:#fff}
-.way__rows{margin-top:1.15rem;display:grid;gap:.9rem;font-size:.98rem;line-height:1.55}
-.way__rows dt{font-weight:600;color:var(--faint);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
-.way__rows dd{margin:.2rem 0 0;color:var(--body-c)}
-.way--featured .way__rows dd{color:rgba(255,255,255,.78)}
-.way .btn{margin-top:auto;width:100%;font-size:.98rem}
-.way .way__rows{margin-bottom:1.6rem}
-
-/* ============ ABOUT ============ */
-.abt{display:grid;grid-template-columns:minmax(240px,.62fr) 1.38fr;gap:clamp(2.5rem,5vw,4.5rem);align-items:start}
-.abt__card{
-  border:1px solid var(--line);border-radius:var(--r);background:#fff;
-  padding:2.1rem 1.9rem;text-align:center;position:sticky;top:calc(var(--header-h) + 24px);
-}
-.abt__portrait{
-  width:140px;height:140px;border-radius:50%;background-size:cover;background-position:center 22%;
-  margin-inline:auto;border:3px solid #fff;outline:2px solid var(--teal);outline-offset:2px;
-}
-.abt__card h3{margin-top:1.3rem;font-weight:700;font-size:1.35rem;letter-spacing:-.02em}
-.abt__card .role{margin-top:.3rem;font-size:.95rem;color:var(--muted);line-height:1.45}
-.abt__card .role b{display:block;color:var(--ink);font-weight:600;margin-top:.5rem;font-size:.92rem}
-.abt__intro{font-size:1.3rem;font-weight:600;color:var(--ink);letter-spacing:-.02em;line-height:1.45;max-width:620px;text-wrap:pretty}
-.abt__copy{margin-top:1.2rem;display:grid;gap:1rem;max-width:620px}
-.abt__copy p{font-size:1.06rem;line-height:1.65;text-wrap:pretty}
-.abt__copy strong{color:var(--ink);font-weight:600}
-.abt__proofs{margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;max-width:760px}
-.abt__proof{border-top:2px solid var(--ink);padding-top:1rem}
-.abt__proof b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.25rem;letter-spacing:-.02em;color:var(--ink);line-height:1.2}
-.abt__proof span{display:block;margin-top:.35rem;font-size:.95rem;line-height:1.5;color:var(--muted)}
-.abt__cta{margin-top:2rem;display:flex;gap:.85rem;flex-wrap:wrap}
-
-/* ============ SECONDARY ============ */
-.secondary{border-top:1px solid var(--line);background:var(--paper)}
-.secondary__inner{padding:clamp(52px,6vw,76px) 0;display:grid;grid-template-columns:1.3fr 1fr;gap:3rem}
-.secondary .kick{margin-bottom:.7rem}
-.secondary h3{font-weight:700;font-size:1.3rem;letter-spacing:-.02em}
-.chips{margin-top:1.15rem;display:flex;flex-wrap:wrap;gap:.5rem;max-width:600px}
-.chip{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.42rem .9rem;font-size:.9rem;font-weight:500;color:var(--body-c);white-space:nowrap}
-a.chip:hover{border-color:var(--teal);color:var(--teal)}
-
-/* ============ FINAL CTA ============ */
-.cta-note{margin-top:2.25rem;padding-top:1.3rem;border-top:1px solid var(--line-dark);font-size:1rem;color:rgba(255,255,255,.58);max-width:620px}
-
-/* ============ FOOTER ============ */
-footer{background:var(--ink);border-top:1px solid var(--line-dark);padding:2.25rem 0 2.5rem;color:rgba(255,255,255,.45);font-size:.95rem}
-.footer__inner{
-  width:min(1240px,calc(100% - 3rem));margin-inline:auto;
-  display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;
-}
-.footer__id b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.05rem;color:#fff}
-.footer__id span{display:block;margin-top:.2rem;font-size:.88rem;color:rgba(255,255,255,.5)}
-.footer__links{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.92rem}
-.footer__links a{color:rgba(255,255,255,.65);min-height:44px;display:inline-flex;align-items:center}
-.footer__links a:hover{color:#fff}
-.footer__legal{width:100%;margin-top:.5rem;font-size:.85rem;color:rgba(255,255,255,.35)}
-
-/* ============ MOTION ============ */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.on{opacity:1;transform:none}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes dash{to{stroke-dashoffset:-140}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
-  .proc::before{transform:scaleX(1)}
-  .proc__step{opacity:1;transform:none}
-}
-
-/* focus visibility */
-a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outline-offset:3px;border-radius:2px}
-.sec--dark a:focus-visible,.sec--dark button:focus-visible,.hdr a:focus-visible,.hdr button:focus-visible{outline-color:#fff}
-
-/* ============ RESPONSIVE ============ */
-@media (max-width:1023px){
-  :root{--header-h:64px}
-  .hdr__nav{display:none}
-  .hdr__burger{display:grid}
-  .hdr__brand img{width:28px;height:28px}
-  .hdr__brand span{font-size:1rem}
-  .pos{grid-template-columns:1fr;gap:2.5rem}
-  .ways{grid-template-columns:1fr;gap:1.5rem}
-  .abt{grid-template-columns:1fr;gap:2.5rem}
-  .abt__card{position:static;max-width:440px}
-  .secondary__inner{grid-template-columns:1fr;gap:2.25rem}
-  .cred__grid{grid-template-columns:1fr 1fr;gap:1.5rem 2rem;padding:1.9rem 0 2.1rem}
-  .cred__item{border-left:0;padding-left:0}
-  .cap{grid-template-columns:1fr 1fr;gap:1.1rem}
-  .proc{gap:1rem}
-}
-@media (max-width:899px){
-  .cap{grid-template-columns:1fr}
-  .hero__grid{grid-template-columns:1fr;gap:1.75rem}
-  .hero__visual{justify-self:start;width:min(100%,340px);max-width:72vw}
-}
-@media (max-width:767px){
-  .hero{padding-top:calc(var(--header-h) + 36px);min-height:auto}
-  .hero__grid{padding-bottom:2.5rem}
-  .hero__brandmark{flex-wrap:wrap;gap:.35rem .75rem}
-  .hero__title{font-size:clamp(2.35rem,10.5vw,3.05rem);max-width:11ch}
-  .hero__sub{font-size:1.05rem;line-height:1.55;margin-top:1.1rem}
-  .hero__visual{display:none}
-  .sec{padding:4.5rem 0}
-  .head{margin-bottom:36px}
-  .h2{font-size:clamp(2.1rem,8.5vw,2.75rem)}
-  .lead{font-size:1.06rem}
-  .proc{grid-template-columns:1fr;gap:0}
-  .proc::before{top:0;bottom:0;left:1.6rem;right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,var(--teal-bright),rgba(47,179,191,.15))}
-  .proc.play::before{transform:scaleY(1)}
-  .proc__step{display:grid;grid-template-columns:auto 1fr;gap:.2rem 1.4rem;padding-bottom:1.75rem}
-  .proc__step:last-child{padding-bottom:0}
-  .proc__step h3{margin-top:.55rem;grid-column:2;font-size:1.3rem}
-  .proc__step p{grid-column:2;font-size:1rem}
-  .proc__num{grid-row:1/3}
-  .proc-closer{font-size:1.45rem}
-  .sysmap{display:none}
-  .sysmap-list{display:grid}
-}
-@media (min-width:768px) and (max-width:1023px){
-  .proc{grid-template-columns:repeat(5,1fr)}
-  .proc::before{left:2.5rem;right:2.5rem}
-}
-@media (max-width:599px){
-  body{font-size:16.5px}
-  .wrap{width:calc(100% - 3rem)}
-  .hero__actions{flex-direction:column;align-items:stretch}
-  .hero__actions .btn{width:100%}
-  .cred__grid{grid-template-columns:1fr;gap:0;padding:.4rem 0}
-  .cred__item{padding:1.05rem 0;border-bottom:1px solid var(--line-dark)}
-  .cred__item:last-child{border-bottom:0}
-  .cred__item b{font-size:1.12rem}
-  .cred__item span{font-size:.95rem}
-  .abt__portrait{width:120px;height:120px}
-  .abt__proofs{grid-template-columns:1fr;gap:1.2rem}
-  .abt__cta .btn{width:100%}
-  .secondary .chip{padding:.4rem .8rem;font-size:.88rem}
-  #contact .btn{width:100%}
-  #contact .hero__actions{flex-direction:column;align-items:stretch}
-  .footer__inner{flex-direction:column;gap:1rem}
-}
-@media (max-width:379px){
-  .wrap{width:calc(100% - 2.5rem)}
-  .hero__title{font-size:2.55rem}
-}
-
-/* ============ CAPABILITY DIAGRAMS ============ */
-.dg{display:flex;flex-direction:column;gap:.85rem;justify-content:center;min-height:100%}
-.dg svg{width:100%;height:auto;display:block;max-width:540px}
-.dg__note{font-size:.82rem;color:var(--muted)}
-.dg__layers{display:flex;flex-direction:column;gap:.3rem}
-.dg__layer{display:flex;justify-content:space-between;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.48rem .8rem;font-size:.84rem;font-weight:600;color:var(--ink)}
-.dg__layer span{font-size:.74rem;color:var(--muted);font-weight:500;text-align:right}
-.dg__layer--core{background:var(--ink);color:#fff;border-color:var(--ink)}
-.dg__layer--core span{color:rgba(255,255,255,.55)}
-.dg__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
-.dg__cell{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.55rem .7rem}
-.dg__cell b{display:block;font-size:.8rem;font-weight:600;color:var(--ink)}
-.dg__cell span{display:block;font-size:.7rem;color:var(--muted);margin-top:.12rem}
-
-/* ============ FEATURED SYSTEMS ============ */
-.fx{display:flex;flex-direction:column;gap:1.4rem}
-.fx + .fx,.fx-more{margin-top:clamp(3.75rem,6.5vw,6rem)}
-.fx__tag{display:inline-block;width:fit-content;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(19,127,139,.35);padding:.32rem .75rem;border-radius:999px}
-.fx__head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem 2.5rem;flex-wrap:wrap}
-.fx__head h3{font-weight:700;font-size:clamp(1.6rem,2.6vw,2.15rem);letter-spacing:-.03em;margin-top:.8rem}
-.fx__head .prob{margin-top:.45rem;font-size:1.1rem;line-height:1.55;color:var(--body-c);max-width:640px;text-wrap:pretty}
-.fx__foot{display:grid;grid-template-columns:1.6fr 1fr;gap:2.25rem;border-top:1px solid var(--line);padding-top:1.1rem}
-.fx__what dt{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-.fx__what dd{margin:.4rem 0 0;font-size:1.05rem;line-height:1.6;color:var(--ink);text-wrap:pretty}
-.fx__meta{display:flex;flex-direction:column;gap:.4rem;font-size:.92rem;color:var(--muted);justify-content:flex-start}
-.fx__meta b{color:var(--ink);font-weight:600}
-
-/* product visual shells */
-.pv{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 26px 60px rgba(16,17,20,.1)}
-.pv--dark{background:#0C0D10;border-color:#26272B}
-.pv__bar{display:flex;align-items:center;gap:.9rem;padding:.85rem 1.5rem;border-bottom:1px solid var(--line);background:#FBFBF9;font-size:.88rem;color:var(--muted);flex-wrap:wrap}
-.pv--dark .pv__bar{background:transparent;border-color:rgba(255,255,255,.09);color:rgba(255,255,255,.5)}
-.pv__mark{width:26px;height:26px;border-radius:6px;background:var(--ink);color:var(--teal-bright);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:.85rem;flex-shrink:0}
-.pv--dark .pv__mark{background:var(--teal-bright);color:#0C0D10}
-.pv__name{font-family:var(--font-display);font-weight:700;color:var(--ink);font-size:.98rem}
-.pv--dark .pv__name{color:#fff}
-.pv__chip{margin-left:auto;font-size:.78rem;font-weight:700;background:var(--ink);color:#fff;border-radius:6px;padding:.42rem .85rem;white-space:nowrap}
-.pv--dark .pv__chip{background:#fff;color:#0C0D10}
-.pill{font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;background:var(--teal-dim);color:var(--teal);white-space:nowrap}
-.pill--warn{background:rgba(180,83,9,.08);color:var(--amber)}
-
-/* exec dashboard visual */
-.xk{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;padding:1rem 1.5rem 0}
-.xk__c{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:9px;padding:.85rem 1rem}
-.xk__c small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45)}
-.xk__c b{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#fff;margin-top:.22rem;letter-spacing:-.01em}
-.xk__c span{display:block;font-size:.78rem;font-weight:600;color:var(--teal-bright);margin-top:.1rem}
-.xk__c .mut{color:rgba(255,255,255,.5);font-weight:500}
-.xk__c--warn{background:rgba(245,158,11,.07);border:1.5px solid rgba(245,158,11,.5)}
-.xk__c--warn small,.xk__c--warn b,.xk__c--warn span{color:#F5B04C}
-.xbrief{margin:1rem 1.5rem 1.5rem;background:linear-gradient(160deg,rgba(47,179,191,.1),rgba(47,179,191,.02));border:1px solid rgba(47,179,191,.35);border-radius:11px;padding:1.3rem 1.5rem}
-.aik{display:flex;align-items:center;gap:.5rem;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-bright)}
-.aik::before{content:'✦';font-size:.85rem}
-.xbrief__t{font-family:var(--font-display);font-size:1.2rem;font-weight:600;line-height:1.5;color:rgba(255,255,255,.94);margin-top:.75rem;max-width:62ch;letter-spacing:-.005em}
-.xbrief__acts{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
-.xact{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:.8rem .9rem}
-.xact small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F5B04C}
-.xact--teal small{color:var(--teal-bright)}
-.xact b{display:block;font-size:.88rem;font-weight:600;color:#fff;margin-top:.3rem;line-height:1.35}
-
-/* CRM visual */
-.cv{display:grid;grid-template-columns:1.35fr 1fr}
-.cv__l{padding:1.4rem 1.6rem;min-width:0}
-.cv__name{font-family:var(--font-display);font-size:1.35rem;font-weight:700;color:var(--ink);letter-spacing:-.02em}
-.cv__kv{display:flex;gap:2.4rem;margin-top:1.1rem;flex-wrap:wrap}
-.cv__kv small{display:block;font-size:.74rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
-.cv__kv b{display:block;font-family:var(--font-display);font-size:1.45rem;font-weight:700;color:var(--ink);margin-top:.15rem}
-.cv__rows{margin-top:1.25rem;border-top:1px solid #F0F0ED}
-.crow{display:flex;gap:.75rem;align-items:center;padding:.82rem 0;border-bottom:1px solid #F0F0ED;font-size:.95rem;color:var(--ink)}
-.crow i{width:8px;height:8px;border-radius:50%;flex-shrink:0;background:var(--teal)}
-.crow i.warn{background:var(--amber)}
-.crow i.off{background:#C9C9C5}
-.crow .pill{margin-left:auto}
-.cv__ai{background:var(--ink);color:#fff;padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.95rem}
-.cv__ai .aik{color:var(--teal-bright)}
-.cv__health small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)}
-.cv__health b{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#F5B04C;margin-top:.2rem}
-.airec{border:1.5px solid rgba(47,179,191,.5);background:rgba(47,179,191,.08);border-radius:10px;padding:.95rem 1.05rem}
-.airec small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-bright)}
-.airec p{margin:.45rem 0 0;font-size:.98rem;font-weight:600;line-height:1.5;color:#fff}
-.airec span{display:block;font-size:.82rem;color:rgba(255,255,255,.65);margin-top:.55rem}
-.airec span b{color:var(--teal-bright)}
-.aibtn{background:#fff;color:var(--ink);font-size:.92rem;font-weight:700;text-align:center;padding:.8rem;border-radius:8px;margin-top:auto}
-
-/* voice visual */
-.vv__top{background:var(--ink);color:#fff;padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;font-size:.88rem}
-.vv__live{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;color:var(--teal-bright);letter-spacing:.05em}
-.vv__live::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--teal-bright);box-shadow:0 0 0 4px rgba(47,179,191,.22);animation:blink 1.6s ease infinite}
-.vv__time{font-family:var(--font-display);font-size:1.15rem;font-weight:700}
-.vv__top .dim{color:rgba(255,255,255,.5)}
-.vv__conf{margin-left:auto;color:var(--teal-bright);font-weight:700}
-.vv__over{border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:.4rem .85rem;font-size:.8rem;font-weight:600}
-.vv{display:grid;grid-template-columns:1.3fr 1fr}
-.vv__tx{padding:1.3rem 1.5rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
-.bub{background:#F4F4F1;border-radius:12px 12px 12px 4px;padding:.78rem 1rem;font-size:.95rem;line-height:1.5;color:var(--ink);max-width:88%;width:fit-content}
-.bub mark{background:rgba(180,83,9,.14);color:inherit;font-weight:600;padding:0 3px;border-radius:3px}
-.bub--ai{background:var(--ink);color:#fff;border-radius:12px 12px 4px 12px;align-self:flex-end}
-.bub__wrap{display:flex;flex-direction:column;gap:.4rem;max-width:100%}
-.bub__wrap--r{align-items:flex-end}
-.bub__tags{display:flex;gap:.4rem;flex-wrap:wrap}
-.vv__co{border-left:1px solid var(--line);background:#FBFBF9;padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.85rem}
-.vv__co .aik{color:var(--teal)}
-.vv__scores{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.vv__sc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.75rem .95rem}
-.vv__sc small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
-.vv__sc b{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--teal);margin-top:.1rem}
-.vv__sc b.warn{color:var(--amber)}
-.vv__appt{background:var(--ink);color:#fff;border-radius:10px;padding:.95rem 1.05rem}
-.vv__appt small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-bright)}
-.vv__appt b{display:block;font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-top:.3rem}
-.vv__appt span{display:block;font-size:.82rem;color:rgba(255,255,255,.6);margin-top:.15rem}
-.vv__done{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid var(--line);padding-top:.85rem;font-size:.88rem;font-weight:600;color:var(--ink);margin-top:auto}
-.vv__done i{font-style:normal;display:flex;align-items:center;gap:.55rem}
-.vv__done i::before{content:'✓';width:16px;height:16px;border-radius:50%;background:var(--teal);color:#fff;font-size:.62rem;display:grid;place-items:center;flex-shrink:0}
-.vv__done i.pend{color:var(--muted);font-weight:500}
-.vv__done i.pend::before{content:'';background:transparent;border:2px solid #C9C9C5}
-
-/* quote visual */
-.qq{display:grid;grid-template-columns:1.15fr 1fr}
-.qq__l{padding:1.3rem 1.5rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
-.qq__rec{border:1.5px solid rgba(19,127,139,.4);background:rgba(19,127,139,.04);border-radius:11px;padding:.95rem 1.05rem}
-.qq__rec small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
-.qq__rec p{margin:.5rem 0 0;font-size:.92rem;line-height:1.6;color:var(--ink)}
-.qq__rec .why{border-top:1px solid rgba(19,127,139,.2);margin-top:.6rem;padding-top:.6rem;font-size:.86rem;color:var(--body-c)}
-.qq__rec .why b{color:var(--teal)}
-.qq__r{border-left:1px solid var(--line);background:#FBFBF9;padding:1.3rem 1.4rem}
-.qq__r h5{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
-.qline{display:flex;justify-content:space-between;gap:.8rem;padding:.52rem 0;border-bottom:1px solid #EDEDEA;font-size:.9rem;color:var(--body-c)}
-.qline b{color:var(--ink);font-weight:600;white-space:nowrap}
-.qline b.neg{color:var(--amber)}
-.qtot{background:var(--ink);color:#fff;border-radius:10px;padding:.85rem 1.05rem;display:flex;justify-content:space-between;align-items:center;margin-top:.75rem}
-.qtot small{font-size:.76rem;font-weight:600;color:rgba(255,255,255,.6)}
-.qtot b{font-family:var(--font-display);font-size:1.4rem;font-weight:700}
-.qwarn{border:1.5px solid rgba(180,83,9,.45);background:rgba(180,83,9,.05);border-radius:10px;padding:.75rem .95rem;margin-top:.75rem;font-size:.86rem;line-height:1.5;color:var(--body-c)}
-.qwarn b{color:var(--amber)}
-
-/* additional systems */
-.more-h{margin-top:clamp(3.75rem,6.5vw,6rem);padding-top:2.25rem;border-top:1px solid var(--line)}
-.more-h h3{font-weight:700;font-size:1.5rem;letter-spacing:-.03em}
-.gal2{margin-top:1.75rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
-.g2{border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;grid-template-columns:150px 1fr;overflow:hidden}
-.g2__vis{background:var(--paper);border-right:1px solid var(--line);display:grid;place-items:center;padding:1rem}
-.g2__body{padding:1.2rem 1.35rem}
-.g2__body small{display:block;font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
-.g2__body b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.12rem;letter-spacing:-.02em;color:var(--ink);margin-top:.25rem}
-.g2__body p{margin:.4rem 0 0;font-size:.94rem;line-height:1.55;color:var(--muted)}
-.g2__vis svg{display:block}
-
-/* modals */
-.pmx{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:1.5rem;background:rgba(8,10,12,.72)}
-.pmx.open{display:flex}
-.pmx__box{width:min(920px,100%);max-height:88vh;overflow:auto;background:#fff;border-radius:12px;padding:2rem 2.25rem 2.25rem}
-.pmx__top{display:flex;justify-content:space-between;align-items:flex-start;gap:1.25rem}
-.pmx__top h3{font-weight:700;font-size:1.55rem;letter-spacing:-.03em;margin-top:.8rem}
-.pmx__top p{margin-top:.45rem;font-size:1.02rem;line-height:1.55;color:var(--body-c);max-width:560px}
-.pmx__close{flex-shrink:0;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;font-size:1rem;color:var(--muted)}
-.pmx__close:hover{border-color:var(--ink);color:var(--ink)}
-.pmx__stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-top:1.5rem}
-.pmx__st{border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem}
-.pmx__st--warn{border:1.5px solid rgba(180,83,9,.4);background:rgba(180,83,9,.04)}
-.pmx__st small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
-.pmx__st--warn small{color:var(--amber)}
-.pmx__st b{display:block;font-family:var(--font-display);font-size:1.4rem;font-weight:700;color:var(--ink);margin-top:.2rem}
-.pmx__st--warn b{color:var(--amber)}
-.pmx__st span{display:block;font-size:.8rem;color:var(--muted);margin-top:.1rem}
-.pmx__rows{margin-top:1.25rem;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.pmx__row{display:grid;grid-template-columns:1.3fr 1.6fr 1.3fr;gap:1rem;padding:.9rem 1.2rem;border-bottom:1px solid #F0F0ED;align-items:center;font-size:.92rem}
-.pmx__row:last-child{border-bottom:0}
-.pmx__row b{color:var(--ink);font-weight:600}
-.pmx__row .why{color:var(--amber)}
-.pmx__row .act{color:var(--teal);font-weight:600}
-.pmx__doc{margin-top:1.5rem;border:1px solid var(--line);border-radius:10px;padding:1.5rem 1.75rem}
-.pmx__doc h4{font-family:var(--font-display);font-size:1.1rem;font-weight:700;border-bottom:2px solid var(--ink);padding-bottom:.7rem}
-.pmx__doc h4 span{display:block;font-family:'Inter',sans-serif;font-size:.8rem;font-weight:500;color:var(--faint);margin-top:.25rem}
-.pmx__doc p{margin-top:.9rem;font-size:.96rem;line-height:1.7;color:var(--body-c)}
-.pmx__doc p b{color:var(--ink)}
-.pmx__note{margin-top:1.1rem;font-size:.84rem;color:var(--faint)}
-.pmx__big{margin-top:1.5rem;background:var(--ink);color:#fff;border-radius:10px;padding:1.4rem 1.6rem}
-.pmx__big small{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-bright)}
-.pmx__big b{display:block;font-family:var(--font-display);font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin-top:.35rem}
-.pmx__big span{display:block;font-size:.92rem;color:rgba(255,255,255,.65);margin-top:.3rem}
-
-/* about experience */
-.abt__exp{margin-top:2rem;max-width:640px;border-top:2px solid var(--ink);padding-top:1.2rem}
-.abt__exp h4{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-.abt__exp ul{list-style:none;margin-top:.85rem;display:grid;gap:.6rem}
-.abt__exp li{font-size:1.02rem;line-height:1.55;color:var(--body-c);padding-left:1.15rem;position:relative}
-.abt__exp li::before{content:'';position:absolute;left:0;top:.5em;width:.45rem;height:.45rem;background:var(--teal)}
-
-/* inquiry form */
-.iq{margin-top:2.25rem;max-width:680px;display:grid;gap:1.1rem}
-.iq__fields{display:grid;gap:1.1rem}
-.iq__row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
-.iq label{display:block;font-size:.85rem;font-weight:600;color:rgba(255,255,255,.72);margin-bottom:.4rem}
-.iq input,.iq select,.iq textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.28);border-radius:var(--r);padding:.8rem .95rem;color:#fff;font:inherit;font-size:.96rem}
-.iq select option{color:var(--ink)}
-.iq input:focus,.iq select:focus,.iq textarea:focus{outline:2px solid var(--teal-bright);outline-offset:1px}
-.iq textarea{resize:vertical}
-.iq__actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:.4rem}
-.iq__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.iq__status{margin-top:.25rem;font-size:.98rem;line-height:1.5;min-height:1.5em}
-.iq__status[data-state="ok"]{color:#8FE3C2}
-.iq__status[data-state="err"]{color:#FFB4A8}
+.iq input:focus,.iq select:focus,.iq textarea:focus{border-color:var(--teal-bright);outline:none}
+.iq option{color:var(--ink)}
+.iq__hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+.iq__actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.iq__status{margin-top:1rem;min-height:1.4em;font-size:.95rem}
+.iq__status[data-state="ok"]{color:var(--teal-bright)}
+.iq__status[data-state="err"]{color:#F5A896}
 .iq__status[data-state="pending"]{color:rgba(255,255,255,.7)}
-.iq.is-sent .iq__fields{display:none}
-.iq.is-sent .iq__actions{display:none}
+.iq.is-sent .iq__fields,.iq.is-sent .iq__actions{display:none}
 
-@media (max-width:1023px){
-  .fx__foot{grid-template-columns:1fr;gap:1.1rem}
-  .xk{grid-template-columns:repeat(2,1fr)}
-  .gal2{grid-template-columns:1fr}
-  .pmx__stats{grid-template-columns:1fr 1fr}
-  .pmx__row{grid-template-columns:1fr;gap:.25rem}
+footer{
+  background:var(--ink);border-top:1px solid var(--line-dark);
+  padding:2rem 0 2.25rem;color:rgba(255,255,255,.45);font-size:.92rem;
 }
-@media (max-width:899px){
-  .cv,.vv,.qq{grid-template-columns:1fr}
-  .cv__ai,.vv__co,.qq__r{border-left:0;border-top:1px solid var(--line)}
-  .xbrief__acts{grid-template-columns:1fr}
-  .g2{grid-template-columns:120px 1fr}
+.footer__inner{
+  width:var(--wrap);margin-inline:auto;display:flex;flex-wrap:wrap;
+  gap:1rem 2rem;align-items:center;justify-content:space-between;
 }
-@media (max-width:599px){
-  .xk{grid-template-columns:1fr 1fr;padding:1rem 1rem 0}
-  .xbrief{margin:1rem 1rem 1.25rem}
-  .pv__ctx{display:none}
+.footer__id b{display:block;font-family:var(--font-display);font-weight:700;color:#fff;font-size:1rem}
+.footer__id span{display:block;margin-top:.2rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+.footer__links{display:flex;flex-wrap:wrap;gap:1.15rem}
+.footer__links a{color:rgba(255,255,255,.65)}
+.footer__links a:hover{color:#fff}
+.footer__legal{width:100%;font-size:.82rem;color:rgba(255,255,255,.35)}
+
+@media (max-width:980px){
+  .offer-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr;gap:1.75rem}
+}
+@media (max-width:640px){
+  .hero{min-height:auto;padding:calc(var(--header-h) + 2.25rem) 0 3rem}
+  .offer-grid{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
   .iq__row{grid-template-columns:1fr}
   .iq__actions .btn{width:100%}
-  .cv__kv{gap:1.4rem}
-  .fx__cta{width:100%}
-  .g2{grid-template-columns:1fr}
-  .g2__viz{min-height:140px}
-  .pmx__box{padding:1.35rem 1.15rem 1.5rem;border-radius:10px;max-height:92vh}
-  .pmx__top{gap:1rem}
-  .ways .btn{width:100%}
-  .cap-panel .btn,.fx__foot .btn{width:100%}
-  .mnav__links a{font-size:1.35rem;padding:.9rem 0}
-  .vv__top{gap:.65rem;padding:.8rem 1rem}
-  .pv__bar{padding:.75rem 1rem}
+  .footer__inner{flex-direction:column;align-items:flex-start}
 }
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-
 <!-- SITE_NAV_START -->
 <header class="site-hdr site-hdr--over-hero" id="siteHdr">
   <div class="site-hdr__inner">
     <a class="site-hdr__brand" href="/"><img src="assets/logo.png" alt="Solution Studio"><span>Solution Studio</span></a>
     <ul class="site-hdr__nav">
-      <li><a href="/#work">Work</a></li>
+      <li><a href="/#offer">Work</a></li>
       <li><a href="/ai/">For business</a></li>
       <li><a href="/serviceai/">For trades</a></li>
       <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -650,7 +182,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outlin
     </button>
   </div>
   <ul class="site-mnav__links">
-    <li><a href="/#work">Work</a></li>
+    <li><a href="/#offer">Work</a></li>
     <li><a href="/ai/">For business</a></li>
     <li><a href="/serviceai/">For trades</a></li>
     <li><a href="/nonprofitai/">For nonprofits</a></li>
@@ -659,622 +191,138 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outlin
   <a class="site-mnav__cta" href="#contact">Let's Build Together</a>
 </div>
 <!-- SITE_NAV_END -->
-<main id="main">
 
-<section class="hero" aria-label="Introduction">
-  <div class="hero__media" id="heroImg" role="img" aria-label="Aerial view of Lake Michigan shoreline near Traverse City"></div>
-  <div class="hero__grid">
+<main id="main">
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__media" id="heroImg" role="img" aria-label="Aerial view of Lake Michigan shoreline near Traverse City"></div>
     <div class="hero__content">
-      <div class="hero__brandmark" aria-hidden="false">
-        <span>Solution Studio</span>
-        <small>Traverse City · AI &amp; growth systems</small>
-      </div>
-      <h1 class="hero__title">Build the systems that grow businesses.</h1>
-      <p class="hero__sub">Solution Studio works directly with founders and leadership teams to connect revenue, sales, product, AI, and software into systems that create measurable growth.</p>
+      <div class="hero__brand">Solution Studio</div>
+      <h1 class="hero__title">We build the AI and software systems that grow your business.</h1>
+      <p class="hero__sub">Practical builds for founders and owners — from revenue workflows to field operations — led directly by Nick Perez.</p>
       <div class="hero__actions">
         <a class="btn btn-white" href="#contact">Let's Build Together</a>
-        <a class="btn btn-ghost" href="#work">See selected work</a>
       </div>
     </div>
-    <div class="hero__visual" aria-hidden="true">
-      <img src="assets/illustrations/systems-orbit.svg" alt="" width="420" height="315" decoding="async">
-    </div>
-  </div>
-</section>
+  </section>
 
-<div class="cred">
-  <div class="cred__grid">
-    <div class="cred__item"><b>20+ Years</b><span>Building revenue and growth systems</span></div>
-    <div class="cred__item"><b>Cross-Functional</b><span>Sales, marketing, product, AI, and software</span></div>
-    <div class="cred__item"><b>Strategy Through Execution</b><span>From the initial decision through implementation</span></div>
-    <div class="cred__item"><b>Startup to Enterprise</b><span>Experience across company stages</span></div>
-  </div>
-</div>
-
-<section class="sec" id="positioning">
-  <div class="wrap pos">
-    <div class="pos__body reveal">
-      <div class="kick">How we create value</div>
-      <h2 class="h2">One studio. Connected expertise.</h2>
-      <p>Most business problems do not fit neatly inside one department. Growth may require better positioning, a stronger sales process, a new product experience, or an AI-enabled workflow.</p>
-      <p>Solution Studio works directly with founders and leadership teams to <strong>identify the real constraint, design the right system, and help build it</strong>.</p>
-    </div>
-    <div class="reveal">
-      <div class="sysmap" aria-label="Systems map: seven disciplines connected to business growth. Hover any discipline for detail.">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <line class="hot" x1="50" y1="50" x2="50" y2="9"/>
-          <line class="hot" x1="50" y1="50" x2="85" y2="25"/>
-          <line class="hot" x1="50" y1="50" x2="88" y2="63"/>
-          <line class="hot" x1="50" y1="50" x2="71" y2="91"/>
-          <line class="hot" x1="50" y1="50" x2="29" y2="91"/>
-          <line class="hot" x1="50" y1="50" x2="12" y2="63"/>
-          <line class="hot" x1="50" y1="50" x2="15" y2="25"/>
-        </svg>
-        <div class="sys-node" style="left:50%;top:9%" tabindex="0"><b>Revenue</b><span>Economics, pricing, pipeline, retention, and expansion</span></div>
-        <div class="sys-node" style="left:85%;top:25%" tabindex="0"><b>Enterprise Sales</b><span>Positioning, enablement, partnerships, and deal execution</span></div>
-        <div class="sys-node" style="left:88%;top:63%" tabindex="0"><b>Marketing</b><span>Demand, acquisition, lifecycle, and customer insight</span></div>
-        <div class="sys-node" style="left:71%;top:91%" tabindex="0"><b>Product</b><span>Experience, adoption, roadmap, and expansion</span></div>
-        <div class="sys-node" style="left:29%;top:91%" tabindex="0"><b>AI</b><span>Agents, automation, knowledge, and decision support</span></div>
-        <div class="sys-node" style="left:12%;top:63%" tabindex="0"><b>Software</b><span>Applications, portals, integrations, and operating systems</span></div>
-        <div class="sys-node" style="left:15%;top:25%" tabindex="0"><b>Operations</b><span>Workflow, accountability, reporting, and execution</span></div>
-        <div class="sys-center"><b>BUSINESS GROWTH</b><span>one connected system</span></div>
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="kick">What we offer</div>
+        <h2 class="h2">Clear help for the work that matters.</h2>
+        <p class="lead">Pick the path that fits — or tell us the problem and we’ll recommend the right build.</p>
       </div>
-      <div class="sysmap-list">
-        <div class="sys-center"><b>BUSINESS GROWTH</b><span>one connected system</span></div>
-        <button type="button" class="sys-node"><b>Revenue</b><span>Economics, pricing, pipeline, retention, and expansion.</span></button>
-        <button type="button" class="sys-node"><b>Enterprise Sales</b><span>Positioning, enablement, partnerships, and deal execution.</span></button>
-        <button type="button" class="sys-node"><b>Marketing</b><span>Demand, acquisition, lifecycle, and customer insight.</span></button>
-        <button type="button" class="sys-node"><b>Product</b><span>Experience, adoption, roadmap, and expansion.</span></button>
-        <button type="button" class="sys-node"><b>AI</b><span>Agents, automation, knowledge, and decision support.</span></button>
-        <button type="button" class="sys-node"><b>Software</b><span>Applications, portals, integrations, and operating systems.</span></button>
-        <button type="button" class="sys-node"><b>Operations</b><span>Workflow, accountability, reporting, and execution.</span></button>
+      <div class="offer-grid">
+        <a class="offer reveal" href="/ai/">
+          <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h14"/></svg></div>
+          <h3>For business</h3>
+          <p>Automations and AI workflows that remove busywork and keep humans in control.</p>
+          <span>Explore →</span>
+        </a>
+        <a class="offer reveal" href="/serviceai/">
+          <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19V9l7-5 7 5v10M9 19v-6h6v6"/></svg></div>
+          <h3>For trades</h3>
+          <p>More booked jobs, faster quotes, and cleaner handoffs for service companies.</p>
+          <span>Explore →</span>
+        </a>
+        <a class="offer reveal" href="/nonprofitai/">
+          <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2 4 4 0 017 2c0 5.5-7 10-7 10z"/></svg></div>
+          <h3>For nonprofits</h3>
+          <p>Practical AI that frees staff time for the mission — not another tool stack.</p>
+          <span>Explore →</span>
+        </a>
+        <a class="offer reveal" href="#contact">
+          <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div>
+          <h3>Custom builds</h3>
+          <p>Strategy, software, and fractional leadership when the problem doesn’t fit a template.</p>
+          <span>Talk with Nick →</span>
+        </a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec sec--paper" id="build">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kick">What we build</div>
-      <h2 class="h2">Strategy, systems, and execution.</h2>
-      <p class="lead">Strategy through implementation — each capability reinforces the others.</p>
-    </div>
-    <div class="cap">
-
-      <div class="cap-panel reveal">
-        <div class="cap-body">
-          <h3>Revenue Growth</h3>
-          <p class="out">A connected commercial engine — from market to expansion — measured at every stage.</p>
-          <p class="del">GTM strategy · demand generation · enterprise sales enablement · revenue operations · partnerships</p>
+  <section class="sec sec--paper" id="how">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="kick">How we work</div>
+        <h2 class="h2">Simple process. Direct ownership.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__n">1</div>
+          <h3>Find the real constraint</h3>
+          <p>We start with the operating problem — not a product pitch.</p>
         </div>
-        <div class="cap-vis" aria-hidden="true">
-          <div class="dg">
-            <svg viewBox="0 0 466 206" fill="none" role="img" aria-label="Revenue funnel: demand, pipeline, sales, and retention, with expansion feeding back into demand">
-              <path d="M34 46 L426 46 L404 60 L56 60 Z" fill="rgba(19,127,139,.07)"></path>
-              <path d="M56 92 L404 92 L382 106 L78 106 Z" fill="rgba(19,127,139,.07)"></path>
-              <path d="M78 138 L382 138 L360 152 L100 152 Z" fill="rgba(19,127,139,.07)"></path>
-              <rect x="34" y="14" width="392" height="32" rx="3" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="48" y="35" font-size="13" font-weight="600" fill="#101114">Demand</text>
-              <text x="412" y="35" font-size="12.5" font-weight="600" fill="#137F8B" text-anchor="end">412 MQL / mo</text>
-              <rect x="56" y="60" width="348" height="32" rx="3" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="70" y="81" font-size="13" font-weight="600" fill="#101114">Pipeline</text>
-              <text x="390" y="81" font-size="12.5" font-weight="600" fill="#137F8B" text-anchor="end">$8.4M · 3.1× coverage</text>
-              <rect x="78" y="106" width="304" height="32" rx="3" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="92" y="127" font-size="13" font-weight="600" fill="#101114">Sales</text>
-              <text x="368" y="127" font-size="12.5" font-weight="600" fill="#137F8B" text-anchor="end">24% win · 38-day cycle</text>
-              <rect x="100" y="152" width="260" height="32" rx="3" fill="#101114"></rect>
-              <text x="114" y="173" font-size="13" font-weight="600" fill="#FFFFFF">Retention</text>
-              <text x="346" y="173" font-size="12.5" font-weight="600" fill="#2FB3BF" text-anchor="end">94% · 108% NRR</text>
-              <path d="M368 168 C426 166 442 118 442 62 C442 44 436 32 428 27" stroke="#137F8B" stroke-width="1.8" stroke-dasharray="4 4"></path>
-              <path d="M428 27 L437 26 M428 27 L430 36" stroke="#137F8B" stroke-width="1.8" stroke-linecap="round"></path>
-              <text x="456" y="112" font-size="12" font-weight="600" fill="#137F8B" text-anchor="middle" transform="rotate(90 456 112)">Expansion</text>
-            </svg>
-            <p class="dg__note">One engine, one set of numbers — every stage owned, measured, and feeding the next.</p>
-          </div>
+        <div class="step reveal">
+          <div class="step__n">2</div>
+          <h3>Design the smallest useful system</h3>
+          <p>Keep what works. Build only what removes the bottleneck.</p>
         </div>
-      </div>
-
-      <div class="cap-panel reveal">
-        <div class="cap-body">
-          <h3>AI Applications</h3>
-          <p class="out">Intelligent workflows that act — with retrieval, reasoning, and human approval built in.</p>
-          <p class="del">AI agents · internal tools · CRM automation · knowledge systems · workflow automation</p>
+        <div class="step reveal">
+          <div class="step__n">3</div>
+          <h3>Ship and stay accountable</h3>
+          <p>Nick stays involved from the first decision through the working build.</p>
         </div>
-        <div class="cap-vis" aria-hidden="true">
-          <div class="dg">
-            <svg viewBox="0 0 460 206" fill="none" role="img" aria-label="AI workflow: requests, business data, and knowledge flow through AI reasoning and rules, then human review, action, and reporting">
-              <defs>
-                <marker id="ahg" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8E9196"></path></marker>
-                <marker id="aht" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L8 4L0 8z" fill="#137F8B"></path></marker>
-              </defs>
-              <rect x="10" y="14" width="118" height="34" rx="4" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="69" y="35" font-size="12.5" font-weight="600" fill="#101114" text-anchor="middle">Request</text>
-              <rect x="10" y="86" width="118" height="34" rx="4" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="69" y="107" font-size="12.5" font-weight="600" fill="#101114" text-anchor="middle">Business data</text>
-              <rect x="10" y="158" width="118" height="34" rx="4" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="69" y="179" font-size="12.5" font-weight="600" fill="#101114" text-anchor="middle">Knowledge</text>
-              <path d="M128 31 C152 31 156 84 170 92" stroke="#8E9196" stroke-width="1.5" marker-end="url(#ahg)"></path>
-              <path d="M128 103 L170 103" stroke="#8E9196" stroke-width="1.5" marker-end="url(#ahg)"></path>
-              <path d="M128 175 C152 175 156 122 170 114" stroke="#8E9196" stroke-width="1.5" marker-end="url(#ahg)"></path>
-              <rect x="176" y="77" width="128" height="52" rx="6" fill="#101114"></rect>
-              <text x="240" y="99" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">AI reasoning</text>
-              <text x="240" y="115" font-size="11.5" fill="rgba(255,255,255,.6)" text-anchor="middle">+ business rules</text>
-              <path d="M304 92 C326 84 324 40 327 33" stroke="#137F8B" stroke-width="1.6" marker-end="url(#aht)"></path>
-              <rect x="332" y="14" width="118" height="34" rx="4" fill="rgba(19,127,139,.05)" stroke="#137F8B" stroke-width="1.5"></rect>
-              <text x="391" y="35" font-size="12.5" font-weight="600" fill="#137F8B" text-anchor="middle">Human review</text>
-              <path d="M391 48 L391 82" stroke="#8E9196" stroke-width="1.5" marker-end="url(#ahg)"></path>
-              <rect x="332" y="86" width="118" height="34" rx="4" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="391" y="107" font-size="12.5" font-weight="600" fill="#101114" text-anchor="middle">Action</text>
-              <path d="M391 120 L391 154" stroke="#8E9196" stroke-width="1.5" marker-end="url(#ahg)"></path>
-              <rect x="332" y="158" width="118" height="34" rx="4" fill="#FFFFFF" stroke="#E1E1DE"></rect>
-              <text x="391" y="179" font-size="12.5" font-weight="600" fill="#101114" text-anchor="middle">Reporting</text>
-              <path d="M332 175 C268 175 246 158 241 134" stroke="#137F8B" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#aht)"></path>
-            </svg>
-            <p class="dg__note">Every automated action is grounded in your data, checked against your rules, and approved where it matters.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cap-panel reveal">
-        <div class="cap-body">
-          <h3>Custom Software</h3>
-          <p class="out">Connected product ecosystems — customer-facing, internal, and everything between.</p>
-          <p class="del">Web applications · portals · operations consoles · API integrations · rapid MVPs</p>
-        </div>
-        <div class="cap-vis" aria-hidden="true">
-          <div class="dg">
-            <div class="dg__layers">
-              <div class="dg__layer">Customer experience<span>portals · products</span></div>
-              <div class="dg__layer">Internal application<span>consoles · tools</span></div>
-              <div class="dg__layer dg__layer--core">Business logic<span>rules · workflow · AI</span></div>
-              <div class="dg__layer">Data<span>one source of truth</span></div>
-              <div class="dg__layer">Integrations<span>CRM · ERP · APIs</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="cap-panel reveal">
-        <div class="cap-body">
-          <h3>Fractional Leadership</h3>
-          <p class="out">Executive direction with accountability — priorities, owners, cadence, and results.</p>
-          <p class="del">Fractional CMO · Head of Growth · GTM leadership · sales enablement · AI strategy</p>
-        </div>
-        <div class="cap-vis" aria-hidden="true">
-          <div class="dg">
-            <div class="dg__grid">
-              <div class="dg__cell"><b>Priorities</b><span>what matters now</span></div>
-              <div class="dg__cell"><b>Owners</b><span>one name per result</span></div>
-              <div class="dg__cell"><b>Metrics</b><span>leading indicators</span></div>
-              <div class="dg__cell"><b>Decisions</b><span>logged and reviewed</span></div>
-              <div class="dg__cell"><b>Cadence</b><span>weekly rhythm</span></div>
-              <div class="dg__cell"><b>Accountability</b><span>results, not activity</span></div>
-            </div>
-            <p class="dg__note">The operating model installed alongside the leadership.</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="work">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kick">Selected work</div>
-      <h2 class="h2">Systems running real businesses.</h2>
-      <p class="lead">Three client systems in production, and the prototypes behind what's next. Interfaces are shown with representative data.</p>
-    </div>
-
-    <!-- Executive Operating Dashboard -->
-    <article class="fx reveal" data-screen-label="Executive Operating Dashboard">
-      <div class="fx__head">
-        <div>
-          <span class="fx__tag">Client system · In production</span>
-          <h3>Executive Operating Dashboard</h3>
-          <p class="prob">Leadership ran the business on stale spreadsheets assembled by hand.</p>
-        </div>
-        <button type="button" class="btn btn-line fx__cta" data-modal="m-exec" aria-haspopup="dialog">View the system</button>
-      </div>
-      <div class="pv pv--dark">
-        <div class="pv__bar"><span class="pv__mark">M</span><span class="pv__name">Meridian</span><span class="pv__ctx">Executive overview · Aug MTD · refreshed 6:00 AM</span><span class="pv__chip">Export board update</span></div>
-        <div class="xk">
-          <div class="xk__c"><small>Revenue MTD</small><b>$1.42M</b><span>+6% vs target</span></div>
-          <div class="xk__c xk__c--warn"><small>Gross margin</small><b>41.2%</b><span>−4.2 pts · 3rd week</span></div>
-          <div class="xk__c"><small>Quarter forecast</small><b>$4.9M</b><span class="mut">92% confidence</span></div>
-          <div class="xk__c"><small>Operating cash</small><b>7.2 mo</b><span class="mut">at current burn</span></div>
-        </div>
-        <div class="xbrief">
-          <div class="aik">CEO briefing · Monday, Aug 3</div>
-          <p class="xbrief__t">Revenue remains ahead of target, but margin has declined for the third consecutive week. Three enterprise deals represent 46% of the quarter forecast and have not advanced in more than 14 days.</p>
-          <div class="xbrief__acts">
-            <div class="xact"><small>Decide today</small><b>Review margin by service line</b></div>
-            <div class="xact"><small>Decide today</small><b>Escalate stalled deals · $2.25M</b></div>
-            <div class="xact xact--teal"><small>This week</small><b>Approve inventory purchase</b></div>
-          </div>
-        </div>
-      </div>
-      <div class="fx__foot">
-        <div class="fx__what"><dt>What it changes</dt><dd>The CEO opens one screen and knows what changed, why it matters, and the two or three decisions the day requires — on current numbers instead of last month's.</dd></div>
-        <div class="fx__meta"><span><b>Role:</b> operating model design, product design, system build</span><span><b>Status:</b> client system, in production</span></div>
-      </div>
-    </article>
-
-    <!-- AI-Enabled CRM -->
-    <article class="fx reveal" data-screen-label="AI-Enabled CRM">
-      <div class="fx__head">
-        <div>
-          <span class="fx__tag">Client system · In production</span>
-          <h3>AI-Enabled CRM</h3>
-          <p class="prob">Sales data lived in five tools, and pipeline risk surfaced too late to act.</p>
-        </div>
-        <button type="button" class="btn btn-line fx__cta" data-modal="m-crm" aria-haspopup="dialog">View the system</button>
-      </div>
-      <div class="pv">
-        <div class="pv__bar"><span class="pv__mark">C</span><span class="pv__name">Cadence</span><span class="pv__ctx">Accounts / Lakemont Property Group</span><span class="pill pill--warn" style="margin-left:auto">● At risk</span></div>
-        <div class="cv">
-          <div class="cv__l">
-            <div class="cv__name">Lakemont Property Group</div>
-            <div class="cv__kv">
-              <div><small>Value</small><b>$185,000</b></div>
-              <div><small>Probability</small><b>65%</b></div>
-              <div><small>Expected close</small><b>Sep 18</b></div>
-            </div>
-            <div class="cv__rows">
-              <div class="crow"><i></i>Proposal viewed — 3rd open · 6 min on pricing<span class="pill">Buying signal</span></div>
-              <div class="crow"><i class="warn"></i>No email response in four days<span class="pill pill--warn">Stalling</span></div>
-              <div class="crow"><i class="off"></i>CFO not on Thursday's meeting invite</div>
-            </div>
-          </div>
-          <div class="cv__ai">
-            <div class="aik">Revenue intelligence</div>
-            <div class="cv__health"><small>Deal health</small><b>At risk</b></div>
-            <div class="airec">
-              <small>Recommended action</small>
-              <p>Add the CFO to Thursday's meeting and include the three-year cost comparison.</p>
-              <span>Close probability 65% → <b>78%</b></span>
-            </div>
-            <div class="aibtn">Prepare follow-up</div>
-          </div>
-        </div>
-      </div>
-      <div class="fx__foot">
-        <div class="fx__what"><dt>What it changes</dt><dd>Salespeople open an account and see the next action worth taking. Leadership sees where the forecast is at risk while there is still time to fix it.</dd></div>
-        <div class="fx__meta"><span><b>Role:</b> strategy, product design, system architecture, build direction</span><span><b>Status:</b> client system, in production</span></div>
-      </div>
-    </article>
-
-    <!-- AI Voice Call Center -->
-    <article class="fx reveal" data-screen-label="AI Voice Call Center">
-      <div class="fx__head">
-        <div>
-          <span class="fx__tag">Client system · In production</span>
-          <h3>AI Voice Call Center</h3>
-          <p class="prob">Phone-heavy businesses lose revenue after hours and during peak load.</p>
-        </div>
-        <button type="button" class="btn btn-line fx__cta" data-modal="m-voice" aria-haspopup="dialog">View the system</button>
-      </div>
-      <div class="pv">
-        <div class="vv__top"><span class="vv__live">LIVE</span><span class="vv__time">02:41</span><span><b>Sarah Mitchell</b></span><span class="dim pv__ctx">(616) 555-0184 · existing customer</span><span class="vv__conf">AI confidence 96%</span><span class="vv__over">Take over call</span></div>
-        <div class="vv">
-          <div class="vv__tx">
-            <div class="bub__wrap"><div class="bub">Our furnace is short-cycling again — we need someone out <mark>this week</mark>.</div><div class="bub__tags"><span class="pill">Intent · furnace repair</span><span class="pill pill--warn">Urgency · high</span></div></div>
-            <div class="bub__wrap bub__wrap--r"><div class="bub bub--ai">I can see your Bryant unit from last fall's visit. Thursday at 10:00 AM is our first opening — does that work?</div></div>
-            <div class="bub__wrap"><div class="bub">Thursday works. <mark>Is this going to cost more than last time?</mark></div><div class="bub__tags"><span class="pill pill--warn">Objection · price</span></div></div>
-            <div class="bub__wrap bub__wrap--r"><div class="bub bub--ai">Your Comfort Plan covers the diagnostic — any parts are sent to you for approval before work begins.</div><div class="bub__tags"><span class="pill">Plan coverage explained</span></div></div>
-          </div>
-          <div class="vv__co">
-            <div class="aik">Call copilot</div>
-            <div class="vv__scores">
-              <div class="vv__sc"><small>Lead score</small><b>82</b></div>
-              <div class="vv__sc"><small>Urgency</small><b class="warn">High</b></div>
-            </div>
-            <div class="vv__appt"><small>Appointment</small><b>Thursday · 10:00 AM</b><span>Technician M. Alvarez · CRM syncing</span></div>
-            <div class="vv__done">
-              <i>Appointment confirmed</i>
-              <i>Estimated job value $1,450</i>
-              <i class="pend">Human review not required</i>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="fx__foot">
-        <div class="fx__what"><dt>What it changes</dt><dd>Every call is answered, qualified, and booked — including the calls that used to hit voicemail after hours — and the CRM is updated before the caller hangs up.</dd></div>
-        <div class="fx__meta"><span><b>Role:</b> concept, product design, voice-agent architecture, build</span><span><b>Status:</b> client system, in production</span></div>
-      </div>
-    </article>
-
-    <!-- More systems -->
-    <div class="more-h reveal"><h3>More systems</h3></div>
-    <article class="fx reveal" style="margin-top:1.75rem" data-screen-label="Sales and Quote Agent">
-      <div class="fx__head">
-        <div>
-          <span class="fx__tag">Working prototype</span>
-          <h3>Sales &amp; Quote Agent</h3>
-          <p class="prob">Reps spent hours on account research and quote assembly before every call.</p>
-        </div>
-      </div>
-      <div class="pv">
-        <div class="pv__bar"><span class="pv__mark">Q</span><span class="pv__name">QuoteDesk</span><span class="pv__ctx">Cascade Legal Group · Q-2047 · stage 5 of 6 · Approval</span><span class="pv__chip">Request approval</span></div>
-        <div class="qq">
-          <div class="qq__l">
-            <div class="bub__wrap"><div class="bub">Replace 18 printers across our four locations and add a monthly toner program.</div></div>
-            <div class="bub__wrap bub__wrap--r"><div class="bub bub--ai">Keep the three color units at HQ, or standardize the full fleet on one model?</div></div>
-            <div class="qq__rec">
-              <small>Recommended configuration</small>
-              <p>18× MX-540 · 36-month service agreement · monthly toner program · staged install over two weekends</p>
-              <p class="why">Cuts device models from five to one and creates <b>$1,548/mo recurring revenue</b>.</p>
-            </div>
-          </div>
-          <div class="qq__r">
-            <h5>Live quote</h5>
-            <div class="qline"><span>18× MX-540 device</span><b>$20,700</b></div>
-            <div class="qline"><span>Install + service · 36 mo</span><b>$13,100</b></div>
-            <div class="qline"><span>Toner program</span><b>$1,548/mo</b></div>
-            <div class="qline"><span>Multi-site discount</span><b class="neg">−$2,400</b></div>
-            <div class="qtot"><small>Total contract value</small><b>$87,128</b></div>
-            <div class="qwarn"><b>Approval required</b> — discount exceeds the standard threshold by 2%. Routed to the sales manager.</div>
-          </div>
-        </div>
-      </div>
-      <div class="fx__foot">
-        <div class="fx__what"><dt>What it changes</dt><dd>The AI researches the account, recommends a configuration with commercial reasoning, and builds the quote as the rep talks — with discount rules enforced by the system. Prep time is expected to drop from hours to minutes.</dd></div>
-        <div class="fx__meta"><span><b>Role:</b> product design, pricing logic, prototype</span><span><b>Status:</b> working prototype</span></div>
-      </div>
-    </article>
-
-    <div class="more-h reveal"><h3>Additional systems</h3></div>
-    <div class="gal2">
-      <div class="g2 reveal">
-        <div class="g2__vis" aria-hidden="true"><svg width="104" height="80" viewBox="0 0 104 80" fill="none"><rect x="4" y="50" width="15" height="26" rx="2" fill="rgba(19,127,139,.12)" stroke="#137F8B" stroke-width="1.3"></rect><rect x="27" y="38" width="15" height="38" rx="2" fill="rgba(19,127,139,.22)" stroke="#137F8B" stroke-width="1.3"></rect><rect x="50" y="26" width="15" height="50" rx="2" fill="rgba(19,127,139,.38)" stroke="#137F8B" stroke-width="1.3"></rect><rect x="73" y="13" width="15" height="63" rx="2" fill="#137F8B"></rect><path d="M6 42 C32 34 62 22 94 8" stroke="#101114" stroke-width="1.8"></path><circle cx="94" cy="8" r="3.5" fill="#101114"></circle></svg></div>
-        <div class="g2__body"><small>Product concept</small><b>Investor Portal</b><p>LPs waited on hand-assembled reports. A portal for capital deployment, performance, documents, and milestones.</p></div>
-      </div>
-      <div class="g2 reveal">
-        <div class="g2__vis" aria-hidden="true"><svg width="104" height="80" viewBox="0 0 104 80" fill="none"><rect x="6" y="46" width="26" height="26" rx="3" fill="#FFFFFF" stroke="#101114" stroke-width="1.5"></rect><rect x="38" y="46" width="26" height="26" rx="3" fill="rgba(19,127,139,.12)" stroke="#137F8B" stroke-width="1.5"></rect><rect x="22" y="16" width="26" height="26" rx="3" fill="rgba(19,127,139,.12)" stroke="#137F8B" stroke-width="1.5"></rect><path d="M27 59h12M43 29h12M59 59h12" stroke-width="0"></path><path d="M72 66 C82 54 84 38 96 22" stroke="#137F8B" stroke-width="1.8" stroke-dasharray="4 4"></path><path d="M96 22 L88 23 M96 22 L94 30" stroke="#137F8B" stroke-width="1.8" stroke-linecap="round"></path></svg></div>
-        <div class="g2__body"><small>Working prototype</small><b>Inventory Intelligence</b><p>Stockouts and tied-up working capital. A forecasting layer that predicts demand and flags reorder decisions.</p></div>
-      </div>
-      <div class="g2 reveal">
-        <div class="g2__vis" aria-hidden="true"><svg width="104" height="80" viewBox="0 0 104 80" fill="none"><rect x="8" y="6" width="56" height="68" rx="4" fill="#FFFFFF" stroke="#101114" stroke-width="1.5"></rect><path d="M18 20h36M18 30h36M18 40h24" stroke="#D9D9D5" stroke-width="3" stroke-linecap="round"></path><path d="M18 54h22" stroke="#137F8B" stroke-width="3" stroke-linecap="round"></path><circle cx="74" cy="46" r="15" fill="rgba(19,127,139,.08)" stroke="#137F8B" stroke-width="2"></circle><path d="M85 57 L96 68" stroke="#137F8B" stroke-width="2.5" stroke-linecap="round"></path></svg></div>
-        <div class="g2__body"><small>Internal tool</small><b>Knowledge System</b><p>Institutional knowledge trapped in documents. Semantic search with citations, permissions, and reviewed answers.</p></div>
-      </div>
-      <div class="g2 reveal">
-        <div class="g2__vis" aria-hidden="true"><svg width="104" height="80" viewBox="0 0 104 80" fill="none"><rect x="10" y="6" width="38" height="68" rx="6" fill="#FFFFFF" stroke="#101114" stroke-width="1.5"></rect><path d="M20 20h18M20 28h12" stroke="#D9D9D5" stroke-width="3" stroke-linecap="round"></path><rect x="18" y="40" width="22" height="12" rx="2" fill="rgba(19,127,139,.15)" stroke="#137F8B" stroke-width="1.2"></rect><path d="M58 66 C72 60 64 42 78 36 C92 30 84 18 94 12" stroke="#137F8B" stroke-width="1.8" stroke-dasharray="4 4"></path><circle cx="58" cy="66" r="4" fill="#137F8B"></circle><circle cx="78" cy="36" r="4" fill="#FFFFFF" stroke="#137F8B" stroke-width="1.6"></circle><circle cx="94" cy="12" r="4" fill="#101114"></circle></svg></div>
-        <div class="g2__body"><small>Product concept</small><b>Field Service Application</b><p>Technicians ran on paper and phone calls. A mobile view with routing, tickets, parts, photos, and completion.</p></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec sec--dark" id="how">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kick">How we work</div>
-      <h2 class="h2">From business problem to working system.</h2>
-    </div>
-    <div class="proc" id="procPlay">
-      <div class="proc__step">
-        <div class="proc__num">01</div>
-        <h3>Understand</h3>
-        <p>Learn the business, customer, economics, goals, and constraints.</p>
-      </div>
-      <div class="proc__step">
-        <div class="proc__num">02</div>
-        <h3>Identify</h3>
-        <p>Find the highest-leverage opportunity or bottleneck.</p>
-      </div>
-      <div class="proc__step">
-        <div class="proc__num">03</div>
-        <h3>Design</h3>
-        <p>Create the strategy, workflow, product architecture, and execution plan.</p>
-      </div>
-      <div class="proc__step">
-        <div class="proc__num">04</div>
-        <h3>Build</h3>
-        <p>Develop the system, application, GTM motion, or operating process.</p>
-      </div>
-      <div class="proc__step">
-        <div class="proc__num">05</div>
-        <h3>Improve</h3>
-        <p>Measure the outcome, collect feedback, and refine the system.</p>
-      </div>
-    </div>
-    <p class="proc-closer reveal">Strategy matters. <em>Shipping matters more.</em></p>
-  </div>
-</section>
-
-<section class="sec sec--paper" id="engage">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kick">Ways to work together</div>
-      <h2 class="h2">Three ways to engage.</h2>
-      <p class="lead">Every engagement starts with a direct conversation about the business problem.</p>
-    </div>
-    <div class="ways">
-
-      <div class="way reveal">
-        <small class="k">Advisory</small>
-        <h3>Strategic Advisory</h3>
-        <dl class="way__rows">
-          <div><dt>Best for</dt><dd>Founders and executive teams that need clarity, prioritization, or a clear direction.</dd></div>
-          <div><dt>Typical work</dt><dd>GTM strategy, growth planning, AI strategy, positioning, pricing, and revenue analysis.</dd></div>
-          <div><dt>Outcome</dt><dd>A clear decision, roadmap, and execution plan.</dd></div>
-        </dl>
-        <a class="btn btn-line" href="#contact" data-engagement="Strategic advisory">Discuss an advisory need</a>
-      </div>
-
-      <div class="way way--featured reveal">
-        <small class="k">Build</small>
-        <h3>Build Engagement</h3>
-        <dl class="way__rows">
-          <div><dt>Best for</dt><dd>Organizations that need a working application, system, prototype, or automation.</dd></div>
-          <div><dt>Typical work</dt><dd>AI applications, custom software, CRM systems, portals, dashboards, workflow automation, and MVP development.</dd></div>
-          <div><dt>Outcome</dt><dd>A working product or system, not a presentation.</dd></div>
-        </dl>
-        <a class="btn btn-white" href="#contact" data-engagement="AI or software build">Discuss a build</a>
-      </div>
-
-      <div class="way reveal">
-        <small class="k">Embedded</small>
-        <h3>Fractional Leadership</h3>
-        <dl class="way__rows">
-          <div><dt>Best for</dt><dd>Companies that need experienced leadership without immediately making a full-time executive hire.</dd></div>
-          <div><dt>Typical work</dt><dd>Head of Growth, fractional CMO, GTM leadership, product marketing, sales enablement, revenue operations, and AI strategy.</dd></div>
-          <div><dt>Outcome</dt><dd>Executive direction combined with hands-on implementation.</dd></div>
-        </dl>
-        <a class="btn btn-line" href="#contact" data-engagement="Fractional leadership">Discuss fractional leadership</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="about">
-  <div class="wrap abt">
-    <div class="abt__card reveal">
-      <div class="abt__portrait" id="aboutImg" role="img" aria-label="Nick Perez, principal of Solution Studio"></div>
-      <h3>Nick Perez</h3>
-      <p class="role">Revenue, Growth & AI Operator<b>Principal, Solution Studio</b></p>
-    </div>
-    <div>
-      <div class="kick reveal">About</div>
-      <h2 class="h2 reveal">Built by an operator.</h2>
-      <p class="abt__intro reveal" style="margin-top:1.15rem">Solution Studio is an independent advisory and build practice led by Nick Perez.</p>
-      <div class="abt__copy reveal">
-        <p>For more than 20 years, Solution Studio has helped organizations grow revenue, launch products, modernize operations, and turn complex ideas into practical execution — across startups, privately held companies, healthcare organizations, technology businesses, and Fortune 500 brands.</p>
-        <p>The work connects disciplines that are usually separated: enterprise sales, marketing, product, AI, software, and operations. That lets the studio identify the real constraint and help build the system required to solve it. <strong>Every engagement is led directly by Nick Perez.</strong></p>
-      </div>
-      <div class="abt__exp reveal">
-        <h4>Selected experience</h4>
-        <ul>
-          <li>Led growth across a multi-state healthcare platform.</li>
-          <li>Built enterprise GTM programs serving Fortune 500 brands.</li>
-          <li>Designed AI-enabled operating systems for established service businesses.</li>
-          <li>Developed and launched consumer and healthcare products.</li>
-        </ul>
-      </div>
-      <div class="abt__cta reveal">
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="about__photo reveal" id="aboutImg" role="img" aria-label="Nick Perez, principal of Solution Studio"></div>
+      <div class="reveal">
+        <div class="kick">About</div>
+        <h2 class="h2">Built by an operator.</h2>
+        <p>Solution Studio is the independent practice of Nick Perez — 20+ years connecting revenue, product, AI, and software for companies that need systems that actually work.</p>
+        <p>Every engagement is led directly by Nick. No handoff to a junior team.</p>
         <a class="btn btn-dark" href="#contact">Let's Build Together</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="secondary">
-  <div class="wrap secondary__inner">
-    <div class="reveal">
-      <div class="kick">Industries</div>
-      <h3>Experience across complex businesses.</h3>
-      <div class="chips"><span class="chip">Healthcare</span><span class="chip">Technology</span><span class="chip">SaaS</span><span class="chip">Professional Services</span><span class="chip">Financial Services</span><span class="chip">Manufacturing</span><a class="chip" href="/serviceai/">Home Services</a><a class="chip" href="/serviceai/garage-door/">Garage Door</a><span class="chip">Consumer Products</span><span class="chip">Private Equity</span><a class="chip" href="/nonprofitai/">Nonprofit</a></div>
-    </div>
-    <div class="reveal">
-      <div class="kick">Stack</div>
-      <h3>Built with a modern AI and software stack.</h3>
-      <div class="chips"><span class="chip">OpenAI</span><span class="chip">Anthropic</span><span class="chip">Cursor</span><span class="chip">GitHub</span><span class="chip">Vercel</span><span class="chip">Railway</span><span class="chip">Supabase</span><span class="chip">n8n</span></div>
-    </div>
-  </div>
-</div>
-
-<section class="sec sec--dark" id="contact">
-  <div class="wrap">
-    <div class="kick reveal">Contact</div>
-    <h2 class="h2 reveal">Bring us the business problem.</h2>
-    <p class="lead reveal">The answer may be a stronger go-to-market motion, an AI application, custom software, or fractional leadership. Solution Studio will help identify what needs to be built and turn it into action.</p>
-    <form class="iq reveal" id="iqForm" novalidate>
-      <div class="iq__fields">
-        <div class="iq__row">
-          <div><label for="iqName">Name</label><input id="iqName" name="name" autocomplete="name" required></div>
-          <div><label for="iqCo">Company</label><input id="iqCo" name="company" autocomplete="organization"></div>
+  <section class="sec sec--dark" id="contact">
+    <div class="wrap">
+      <div class="kick reveal">Contact</div>
+      <h2 class="h2 reveal">Tell us what you’re trying to fix.</h2>
+      <p class="lead reveal">Share the problem. We’ll follow up with a clear next step.</p>
+      <form class="iq reveal" id="iqForm" novalidate>
+        <div class="iq__fields">
+          <div class="iq__row">
+            <div><label for="iqName">Name</label><input id="iqName" name="name" autocomplete="name" required></div>
+            <div><label for="iqCo">Company</label><input id="iqCo" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="iq__row">
+            <div><label for="iqEmail">Email</label><input id="iqEmail" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="iqWhen">Approximate timing</label><select id="iqWhen" name="timing"><option>Ready now</option><option>Next 1–3 months</option><option>Later this year</option><option>Just exploring</option></select></div>
+          </div>
+          <div><label for="iqType">Type of engagement</label><select id="iqType" name="engagement"><option>Strategic advisory</option><option>AI or software build</option><option>Fractional leadership</option><option>Not sure yet</option></select></div>
+          <div><label for="iqMsg">What are you trying to build or improve?</label><textarea id="iqMsg" name="message" rows="4"></textarea></div>
+          <div class="iq__hp" aria-hidden="true">
+            <label for="iqWebsite">Website</label>
+            <input id="iqWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
         </div>
-        <div class="iq__row">
-          <div><label for="iqEmail">Email</label><input id="iqEmail" name="email" type="email" autocomplete="email" required></div>
-          <div><label for="iqWhen">Approximate timing</label><select id="iqWhen" name="timing"><option>Ready now</option><option>Next 1–3 months</option><option>Later this year</option><option>Just exploring</option></select></div>
+        <div class="iq__actions">
+          <button class="btn btn-white" type="submit" id="iqSubmit">Let's Build Together</button>
+          <a class="btn btn-ghost" href="mailto:hello@solutionstud.io">Email Solution Studio</a>
         </div>
-        <div><label for="iqType">Type of engagement</label><select id="iqType" name="engagement"><option>Strategic advisory</option><option>AI or software build</option><option>Fractional leadership</option><option>Not sure yet</option></select></div>
-        <div><label for="iqMsg">What are you trying to build or improve?</label><textarea id="iqMsg" name="message" rows="4"></textarea></div>
-        <div class="iq__hp" aria-hidden="true">
-          <label for="iqWebsite">Website</label>
-          <input id="iqWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
-        </div>
-      </div>
-      <div class="iq__actions">
-        <button class="btn btn-white" type="submit" id="iqSubmit">Let's Build Together</button>
-        <a class="btn btn-ghost" href="mailto:hello@solutionstud.io">Email Solution Studio</a>
-      </div>
-      <p class="iq__status" id="iqStatus" role="status" aria-live="polite"></p>
-    </form>
-    <p class="cta-note reveal">Solution Studio accepts a limited number of advisory, build, and fractional engagements at a time so the work stays directly led.</p>
-  </div>
-</section>
-
-<div class="pmx" id="m-exec" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Executive Operating Dashboard — Board Update view">
-  <div class="pmx__box">
-    <div class="pmx__top">
-      <div><span class="fx__tag">Executive Operating Dashboard</span><h3>The Board Update view</h3><p>The same live data, automatically drafted into an investor-ready narrative for the CEO to review, edit, and send.</p></div>
-      <button type="button" class="pmx__close" aria-label="Close">✕</button>
+        <p class="iq__status" id="iqStatus" role="status" aria-live="polite"></p>
+      </form>
     </div>
-    <div class="pmx__doc">
-      <h4>Board Update — August 2026<span>Draft generated from live data · reviewed by the CEO before sending</span></h4>
-      <p><b>Summary.</b> Q3 revenue is tracking 6% ahead of plan at $1.42M month-to-date, with a quarter forecast of $4.9M at 92% confidence. Two items require board awareness: margin compression and forecast concentration.</p>
-      <p><b>Margin.</b> Gross margin has declined 4.2 points against target over three consecutive weeks, isolated to installation labor. Management is reviewing service-line pricing and will present options at the September meeting.</p>
-      <p><b>Forecast risk.</b> Three enterprise opportunities represent 46% of the quarter forecast and have been inactive for more than 14 days. Executive-sponsor escalation is underway; a de-risked forecast of $4.1M excludes them entirely.</p>
-    </div>
-    <p class="pmx__note">Interface shown with representative data.</p>
-  </div>
-</div>
-
-<div class="pmx" id="m-crm" role="dialog" aria-modal="true" aria-hidden="true" aria-label="AI-Enabled CRM — Pipeline Intelligence view">
-  <div class="pmx__box">
-    <div class="pmx__top">
-      <div><span class="fx__tag">AI-Enabled CRM</span><h3>The leadership view: Pipeline Intelligence</h3><p>The same account-level reasoning, rolled up to forecast level — where the gap is, why, and the moves that close it.</p></div>
-      <button type="button" class="pmx__close" aria-label="Close">✕</button>
-    </div>
-    <div class="pmx__stats">
-      <div class="pmx__st"><small>Total pipeline</small><b>$8.4M</b><span>42 open deals</span></div>
-      <div class="pmx__st"><small>Weighted</small><b>$5.1M</b><span>3.1× coverage</span></div>
-      <div class="pmx__st pmx__st--warn"><small>Deals at risk</small><b>3 · $443K</b><span>stalled 14+ days</span></div>
-      <div class="pmx__st"><small>Forecast gap</small><b>−$400K</b><span>vs $5.3M target</span></div>
-    </div>
-    <div class="pmx__rows">
-      <div class="pmx__row"><div><b>Lakemont Property Group</b> · $185K</div><span class="why">CFO not engaged entering approval stage</span><span class="act">Add CFO to Thursday meeting →</span></div>
-      <div class="pmx__row"><div><b>Metro West Clinics</b> · $210K</div><span class="why">Competitor introduced late · pricing pressure</span><span class="act">Send differentiation brief →</span></div>
-      <div class="pmx__row"><div><b>Lakeshore Dental Partners</b> · $92K</div><span class="why">Stalled 16 days · sponsor changed roles</span><span class="act">Escalate to exec sponsor →</span></div>
-    </div>
-    <p class="pmx__note">Interface shown with representative data.</p>
-  </div>
-</div>
-
-<div class="pmx" id="m-voice" role="dialog" aria-modal="true" aria-hidden="true" aria-label="AI Voice Call Center — performance view">
-  <div class="pmx__box">
-    <div class="pmx__top">
-      <div><span class="fx__tag">AI Voice Call Center</span><h3>The owner's view: performance</h3><p>The money argument — a large share of call volume arrives when nobody could answer, and the system converts it instead of losing it.</p></div>
-      <button type="button" class="pmx__close" aria-label="Close">✕</button>
-    </div>
-    <div class="pmx__big"><small>Revenue influenced · July</small><b>$118,400</b><span>from 214 booked appointments — includes $31,900 recovered from after-hours and missed calls (modeled)</span></div>
-    <div class="pmx__stats">
-      <div class="pmx__st"><small>Calls answered</small><b>1,284</b><span>100% answer rate</span></div>
-      <div class="pmx__st"><small>After hours</small><b>297</b><span>previously voicemail</span></div>
-      <div class="pmx__st"><small>Appointments</small><b>214</b><span>+38 vs June</span></div>
-      <div class="pmx__st"><small>Human transfers</small><b>34 · 2.6%</b><span>out-of-scope calls</span></div>
-    </div>
-    <p class="pmx__note">Interface shown with representative data.</p>
-  </div>
-</div>
-
+  </section>
 </main>
+
 <footer>
   <div class="footer__inner">
     <div class="footer__id">
       <b>Solution Studio</b>
-      <span>Nick Perez · Revenue, AI, software, and growth systems.</span>
+      <span>Nick Perez · Traverse City, MI</span>
     </div>
     <div class="footer__links">
-      <a href="/ai/">AI for business</a>
-      <a href="/serviceai/">AI for the trades</a>
-      <a href="/serviceai/garage-door/">Garage door companies</a>
-      <a href="/nonprofitai/">AI for nonprofits</a>
-      <a href="mailto:hello@solutionstud.io">Email Solution Studio</a>
+      <a href="/ai/">For business</a>
+      <a href="/serviceai/">For trades</a>
+      <a href="/nonprofitai/">For nonprofits</a>
+      <a href="mailto:hello@solutionstud.io">Email</a>
       <a href="/privacy/">Privacy</a>
     </div>
     <div class="footer__legal">&copy; 2026 Solution Studio</div>
@@ -1282,45 +330,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outlin
 </footer>
 
 <script>
-  const heroEl = document.getElementById('heroImg');
-  const aboutEl = document.getElementById('aboutImg');
   const pick = (webp, fallback) => {
-    const img = new Image();
-    img.onload = () => { /* webp ok */ };
-    img.onerror = () => {};
-    // Prefer webp when supported
     const ok = document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp') === 0;
     return ok ? webp : fallback;
   };
+  const heroEl = document.getElementById('heroImg');
+  const aboutEl = document.getElementById('aboutImg');
   if (heroEl) heroEl.style.backgroundImage = `url(${pick('assets/hero.webp','assets/hero.jpg')})`;
   if (aboutEl) aboutEl.style.backgroundImage = `url(${pick('assets/portrait.webp','assets/portrait.jpg')})`;
 
-  // Product detail modals
-  const openM = (m) => { m.classList.add('open'); m.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; m.querySelector('.pmx__close').focus(); };
-  const closeM = (m) => { m.classList.remove('open'); m.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
-  document.querySelectorAll('[data-modal]').forEach((btn) => {
-    btn.addEventListener('click', () => openM(document.getElementById(btn.dataset.modal)));
-  });
-  document.querySelectorAll('.pmx').forEach((m) => {
-    m.addEventListener('click', (e) => { if (e.target === m) closeM(m); });
-    m.querySelector('.pmx__close').addEventListener('click', () => closeM(m));
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') document.querySelectorAll('.pmx.open').forEach(closeM);
-  });
-
-  // Engagement CTAs → contact form (pre-select engagement type when provided)
-  document.querySelectorAll('[data-engagement]').forEach((a) => {
-    a.addEventListener('click', () => {
-      const type = a.getAttribute('data-engagement');
-      const select = document.getElementById('iqType');
-      if (type && select) select.value = type;
-    });
-  });
-
-  // Inquiry form → Google Sheet via Apps Script (see forms/inquiry-to-sheet.gs)
   const INQUIRY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyCRsSHLftFMXiwH725m5XkxZIIso3j1AFaV7pfpHtcEr_bja5zXrxVSsA86o8ihF1jJg/exec';
-
   const iqForm = document.getElementById('iqForm');
   const iqStatus = document.getElementById('iqStatus');
   const iqSubmit = document.getElementById('iqSubmit');
@@ -1344,36 +363,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outlin
       page: location.href,
       userAgent: navigator.userAgent
     };
-
     if (!payload.name || !payload.email) {
       setIqStatus('Please add your name and email.', 'err');
       return;
     }
-
-    // Until the Google Apps Script URL is configured, fall back to mailto.
-    if (!INQUIRY_ENDPOINT) {
-      const body = 'Name: ' + payload.name + '\nCompany: ' + payload.company + '\nEmail: ' + payload.email + '\nEngagement: ' + payload.engagement + '\nTiming: ' + payload.timing + '\n\n' + payload.message;
-      const subj = 'Project inquiry — ' + (payload.company || payload.name);
-      setIqStatus('Opening your email app to send this to Solution Studio…', 'pending');
-      location.href = 'mailto:hello@solutionstud.io?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
-      return;
-    }
-
     iqSubmit.disabled = true;
     setIqStatus('Sending…', 'pending');
     try {
       const res = await fetch(INQUIRY_ENDPOINT, {
         method: 'POST',
-        // text/plain avoids a CORS preflight against Google Apps Script
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(payload),
         redirect: 'follow'
       });
       let data = null;
       try { data = await res.json(); } catch (_) {}
-      if (!res.ok || (data && data.ok === false)) {
-        throw new Error((data && data.error) || 'Request failed');
-      }
+      if (!res.ok || (data && data.ok === false)) throw new Error((data && data.error) || 'Request failed');
       iqForm.classList.add('is-sent');
       setIqStatus('Thanks — your note is in. Solution Studio will follow up by email.', 'ok');
       iqForm.reset();
@@ -1383,24 +388,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal-bright);outlin
     }
   });
 
-    // Mobile systems-map expanders
-  document.querySelectorAll('.sysmap-list .sys-node').forEach((node) => {
-    node.addEventListener('click', () => node.classList.toggle('open'));
-  });
-
-  // Scroll-triggered reveals + process/workflow play
   const io = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
       entry.target.classList.add('on');
-      if (entry.target.id === 'procPlay' || entry.target.id === 'aifPlay') entry.target.classList.add('play');
       io.unobserve(entry.target);
     });
-  }, { threshold: 0.15, rootMargin: '0px 0px -30px 0px' });
-  document.querySelectorAll('.reveal, #procPlay, #aifPlay').forEach((el, i) => {
-    if (el.classList.contains('reveal')) el.style.transitionDelay = `${(i % 4) * 0.05}s`;
-    io.observe(el);
-  });
+  }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 </script>
 <script src="assets/site-chrome.js"></script>
 </body>

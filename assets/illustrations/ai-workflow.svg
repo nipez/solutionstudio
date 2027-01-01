@@ -2,7 +2,7 @@
   <title id="aiTitle">Practical AI workflow</title>
   <desc id="aiDesc">Signal in, grounded reasoning, human review, action out</desc>
   <rect width="720" height="360" rx="14" fill="#F2F3F0"/>
-  <g font-family="Syne, system-ui, sans-serif" font-weight="700" font-size="14">
+  <g font-family="Inter Tight, system-ui, sans-serif" font-weight="700" font-size="14">
     <rect x="40" y="64" width="140" height="56" rx="8" fill="#fff" stroke="#D7DAD4"/>
     <text x="110" y="97" text-anchor="middle" fill="#0C0F14">Business signal</text>
     <rect x="40" y="152" width="140" height="56" rx="8" fill="#fff" stroke="#D7DAD4"/>
@@ -14,16 +14,16 @@
   <path d="M180 180 H260" stroke="#8A909A" stroke-width="1.6"/>
   <path d="M190 268 C230 268 240 190 260 180" stroke="#8A909A" stroke-width="1.6" fill="none"/>
   <rect x="260" y="136" width="170" height="88" rx="10" fill="#0C0F14"/>
-  <text x="345" y="172" text-anchor="middle" fill="#fff" font-family="Syne, system-ui, sans-serif" font-size="15" font-weight="700">AI reasoning</text>
-  <text x="345" y="196" text-anchor="middle" fill="#2BB8C4" font-family="DM Sans, system-ui, sans-serif" font-size="13" font-weight="600">+ your rules</text>
+  <text x="345" y="172" text-anchor="middle" fill="#fff" font-family="Inter Tight, system-ui, sans-serif" font-size="15" font-weight="700">AI reasoning</text>
+  <text x="345" y="196" text-anchor="middle" fill="#2BB8C4" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">+ your rules</text>
   <path d="M430 180 C470 180 480 100 500 92" stroke="#0E7A84" stroke-width="1.8" fill="none"/>
   <rect x="500" y="64" width="180" height="56" rx="8" fill="rgba(14,122,132,.1)" stroke="#0E7A84"/>
-  <text x="590" y="97" text-anchor="middle" fill="#0E7A84" font-family="Syne, system-ui, sans-serif" font-size="14" font-weight="700">Human review</text>
+  <text x="590" y="97" text-anchor="middle" fill="#0E7A84" font-family="Inter Tight, system-ui, sans-serif" font-size="14" font-weight="700">Human review</text>
   <path d="M590 120 V152" stroke="#8A909A" stroke-width="1.6"/>
   <rect x="500" y="152" width="180" height="56" rx="8" fill="#fff" stroke="#D7DAD4"/>
-  <text x="590" y="185" text-anchor="middle" fill="#0C0F14" font-family="Syne, system-ui, sans-serif" font-size="14" font-weight="700">Action</text>
+  <text x="590" y="185" text-anchor="middle" fill="#0C0F14" font-family="Inter Tight, system-ui, sans-serif" font-size="14" font-weight="700">Action</text>
   <path d="M590 208 V240" stroke="#8A909A" stroke-width="1.6"/>
   <rect x="500" y="240" width="180" height="56" rx="8" fill="#fff" stroke="#D7DAD4"/>
-  <text x="590" y="273" text-anchor="middle" fill="#0C0F14" font-family="Syne, system-ui, sans-serif" font-size="14" font-weight="700">Reporting</text>
+  <text x="590" y="273" text-anchor="middle" fill="#0C0F14" font-family="Inter Tight, system-ui, sans-serif" font-size="14" font-weight="700">Reporting</text>
   <path d="M500 268 C430 268 400 240 390 210" stroke="#0E7A84" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/>
 </svg>

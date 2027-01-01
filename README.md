@@ -19,7 +19,7 @@ Shared chrome and design tokens live in:
 - `assets/site-chrome.css` / `assets/site-chrome.js` — header + mobile menu
 - `assets/site-design.css` — shared type, color, spacing, buttons, focus/skip-link
 
-Page HTML keeps section content and page-local layout CSS. Prefer Syne (display) + DM Sans (body) + DM Mono (labels).
+Page HTML keeps section content and page-local layout CSS. Type: Inter Tight (display) + Inter (body).
 
 ## Local development (Cursor)
 
