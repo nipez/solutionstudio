@@ -3,15 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solution Studio — AI, software, and growth systems for businesses</title>
+<title>Solution Studio | AI, software, and growth systems for businesses</title>
 <meta name="description" content="Solution Studio helps founders and owners connect revenue, AI, and software into systems that grow the business. Led directly by Nick Perez.">
 <link rel="canonical" href="https://solutionstud.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solutionstud.io/">
-<meta property="og:title" content="Solution Studio — AI, software, and growth systems">
-<meta property="og:description" content="Practical AI and custom software for businesses, trades, and nonprofits — built directly with Nick Perez.">
-<meta property="og:image" content="https://solutionstud.io/assets/hero.jpg">
+<meta property="og:title" content="Solution Studio | AI, software, and growth systems">
+<meta property="og:description" content="Practical AI and custom software for businesses, trades, and nonprofits. Built directly with Nick Perez.">
+<meta property="og:image" content="https://solutionstud.io/assets/og-home.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://solutionstud.io/assets/og-home.jpg">
 <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" href="assets/logo.png">
 <script type="application/ld+json">
@@ -41,42 +42,92 @@ h1,h2,h3,h4{font-family:var(--font-display)}
 
 .hero{
   position:relative;background:var(--ink);overflow:hidden;
-  min-height:min(78vh,680px);display:flex;align-items:flex-end;
-  padding:calc(var(--header-h) + 2.75rem) 0 3.5rem;
+  min-height:min(88vh,820px);display:flex;align-items:center;
+  padding:calc(var(--header-h) + 2.5rem) 0 3.5rem;
 }
 .hero__media{position:absolute;inset:0;background-size:cover;background-position:center 40%}
 .hero__media::after{
   content:'';position:absolute;inset:0;
-  background:linear-gradient(105deg,rgba(8,10,12,.9) 0%,rgba(8,10,12,.55) 48%,rgba(8,10,12,.72) 100%),
-              linear-gradient(180deg,rgba(8,10,12,.45) 0%,transparent 40%,rgba(8,10,12,.85) 100%);
+  background:
+    radial-gradient(ellipse 45% 50% at 78% 35%, rgba(47,179,191,.28), transparent 55%),
+    linear-gradient(115deg,rgba(8,10,12,.94) 0%,rgba(8,10,12,.72) 46%,rgba(8,10,12,.55) 100%),
+    linear-gradient(180deg,rgba(8,10,12,.5) 0%,transparent 42%,rgba(8,10,12,.88) 100%);
 }
-.hero__content{position:relative;z-index:2;width:var(--wrap);margin-inline:auto}
+.hero__grid{
+  position:relative;z-index:2;width:var(--wrap);margin-inline:auto;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
 .hero__brand{
-  font-family:var(--font-display);font-weight:700;font-size:clamp(1.15rem,1.8vw,1.35rem);
-  color:#fff;letter-spacing:-.02em;margin-bottom:1.1rem;
+  font-family:var(--font-display);font-weight:700;font-size:clamp(1.1rem,1.7vw,1.3rem);
+  color:#fff;letter-spacing:-.02em;margin-bottom:1rem;
   opacity:0;animation:ss-up .65s ease forwards .05s;
 }
 .hero__title{
-  font-size:clamp(2.35rem,5.5vw,4rem);line-height:1.05;letter-spacing:-.035em;color:#fff;
-  max-width:18ch;text-wrap:balance;opacity:0;animation:ss-up .65s ease forwards .12s;
+  font-size:clamp(2.3rem,5.2vw,3.85rem);line-height:1.05;letter-spacing:-.035em;color:#fff;
+  max-width:14ch;text-wrap:balance;opacity:0;animation:ss-up .65s ease forwards .12s;
 }
 .hero__sub{
-  margin-top:1.15rem;font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.55;
+  margin-top:1.1rem;font-size:clamp(1.05rem,1.5vw,1.18rem);line-height:1.55;
   color:rgba(255,255,255,.86);max-width:34rem;text-wrap:pretty;
   opacity:0;animation:ss-up .65s ease forwards .24s;
 }
-.hero__actions{margin-top:1.75rem;opacity:0;animation:ss-up .65s ease forwards .36s}
-
-.offer-grid{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;
+.hero__actions{margin-top:1.65rem;display:flex;flex-wrap:wrap;gap:.75rem;opacity:0;animation:ss-up .65s ease forwards .36s}
+.hero__stage{
+  position:relative;opacity:0;animation:ss-up .8s ease forwards .3s;
 }
+.hero__stage::before{
+  content:'';position:absolute;inset:-12% -8%;border-radius:40%;
+  background:radial-gradient(circle, var(--glow), transparent 65%);
+  pointer-events:none;
+}
+.mock{
+  position:relative;border-radius:14px;overflow:hidden;
+  background:#151820;border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 30px 70px rgba(0,0,0,.45);
+  animation:ss-float 7s ease-in-out infinite;
+}
+.mock__bar{
+  display:flex;align-items:center;gap:.4rem;padding:.7rem .9rem;
+  background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.08);
+}
+.mock__dot{width:.55rem;height:.55rem;border-radius:50%;background:rgba(255,255,255,.25)}
+.mock__dot:nth-child(1){background:#ff5f57}
+.mock__dot:nth-child(2){background:#febc2e}
+.mock__dot:nth-child(3){background:#28c840}
+.mock__body{padding:1rem 1.05rem 1.15rem}
+.mock__row{display:grid;grid-template-columns:1.2fr .8fr;gap:.75rem}
+.mock__card{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;padding:.85rem .9rem;
+}
+.mock__card small{display:block;color:rgba(255,255,255,.5);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.mock__card b{display:block;margin-top:.35rem;color:#fff;font-size:1.15rem;letter-spacing:-.02em}
+.mock__card span{display:block;margin-top:.25rem;color:var(--teal-bright);font-size:.85rem}
+.mock__list{margin-top:.75rem;display:grid;gap:.45rem}
+.mock__list i{
+  display:flex;justify-content:space-between;gap:1rem;padding:.55rem .65rem;
+  border-radius:8px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);
+  font-style:normal;color:rgba(255,255,255,.78);font-size:.88rem;
+}
+.mock__list em{font-style:normal;color:var(--teal-bright);font-weight:600}
+.mock--float{
+  position:absolute;right:-4%;bottom:-10%;width:58%;
+  animation:ss-float 8s ease-in-out infinite .6s;
+}
+.mock--float .mock__body{padding:.75rem}
+@media (prefers-reduced-motion:reduce){
+  .mock,.mock--float{animation:none}
+}
+
+.offer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
 .offer{
   display:flex;flex-direction:column;gap:.85rem;padding:1.45rem 1.35rem 1.5rem;
   background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
-  text-decoration:none;transition:border-color .2s,transform .2s;
+  text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s;
   min-height:100%;
 }
-.offer:hover{border-color:var(--ink);transform:translateY(-2px)}
+.offer:hover{border-color:var(--ink);transform:translateY(-3px);box-shadow:0 16px 36px rgba(16,17,20,.08)}
 .offer__icon{
   width:2.6rem;height:2.6rem;border-radius:8px;background:var(--teal-dim);
   display:grid;place-items:center;color:var(--teal);
@@ -86,26 +137,70 @@ h1,h2,h3,h4{font-family:var(--font-display)}
 .offer p{font-size:.98rem;color:var(--muted);line-height:1.5;margin:0}
 .offer span{margin-top:auto;font-size:.92rem;font-weight:600;color:var(--teal)}
 
+.build-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.build{
+  border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#fff;
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.build:hover{border-color:rgba(19,127,139,.45);transform:translateY(-3px);box-shadow:0 18px 40px rgba(16,17,20,.08)}
+.build__vis{
+  min-height:190px;padding:1.1rem;background:
+    radial-gradient(ellipse 70% 80% at 80% 0%, rgba(47,179,191,.16), transparent 55%),
+    #12151c;
+  border-bottom:1px solid var(--line);
+}
+.build__panel{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;padding:.85rem;color:#fff;
+}
+.build__panel small{display:block;opacity:.55;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
+.build__panel b{display:block;margin-top:.3rem;font-size:1.05rem}
+.build__bars{margin-top:.85rem;display:grid;gap:.4rem}
+.build__bars i{display:block;height:.4rem;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;font-style:normal}
+.build__bars i::after{content:'';display:block;height:100%;width:var(--w,60%);background:linear-gradient(90deg,var(--teal),var(--teal-bright))}
+.build__chat{display:grid;gap:.45rem}
+.build__bubble{
+  max-width:88%;padding:.55rem .7rem;border-radius:10px;font-size:.82rem;line-height:1.4;
+  background:rgba(255,255,255,.08);color:rgba(255,255,255,.86);
+}
+.build__bubble.me{margin-left:auto;background:rgba(47,179,191,.22);color:#fff}
+.build__flow{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap;margin-top:.75rem}
+.build__node{
+  padding:.4rem .55rem;border-radius:7px;font-size:.75rem;font-weight:600;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:#fff;
+}
+.build__node.hot{background:var(--teal);border-color:transparent}
+.build__copy{padding:1.2rem 1.25rem 1.35rem}
+.build__copy h3{font-size:1.15rem;margin:0 0 .4rem}
+.build__copy p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.5}
+
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.step{padding-top:.25rem}
+.step{padding:1.35rem 1.25rem;border:1px solid var(--line);border-radius:var(--r-lg);background:#fff;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--ink);transform:translateY(-2px)}
 .step__n{
   display:inline-flex;align-items:center;justify-content:center;
   width:2rem;height:2rem;border-radius:999px;background:var(--ink);color:#fff;
   font-family:var(--font-display);font-weight:700;font-size:.9rem;margin-bottom:1rem;
 }
-.step h3{font-size:1.2rem;margin-bottom:.45rem}
-.step p{color:var(--muted);font-size:1rem;line-height:1.55;margin:0}
+.step h3{font-size:1.15rem;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.98rem;line-height:1.55;margin:0}
 
 .about{
-  display:grid;grid-template-columns:auto 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  display:grid;grid-template-columns:minmax(180px,.7fr) 1.3fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
 }
 .about__photo{
-  width:min(180px,32vw);aspect-ratio:1;border-radius:12px;
+  width:min(240px,100%);aspect-ratio:1;border-radius:14px;
   background:center 18%/cover no-repeat;border:1px solid var(--line);
+  box-shadow:0 18px 40px rgba(16,17,20,.1);
 }
 .about h2{margin-bottom:.75rem}
-.about p{max-width:36rem;margin:0 0 .9rem;color:var(--body-c)}
-.about p:last-of-type{margin-bottom:1.35rem}
+.about p{max-width:38rem;margin:0 0 .85rem;color:var(--body-c)}
+.about p:last-of-type{margin-bottom:1.25rem}
+.about__pts{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.35rem}
+.about__pts span{
+  padding:.4rem .7rem;border:1px solid var(--line);border-radius:var(--r);
+  background:#fff;font-size:.88rem;color:var(--muted);
+}
 
 .iq{margin-top:2rem;max-width:40rem}
 .iq__fields{display:grid;gap:1rem}
@@ -141,12 +236,15 @@ footer{
 .footer__legal{width:100%;font-size:.82rem;color:rgba(255,255,255,.35)}
 
 @media (max-width:980px){
-  .offer-grid{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr;gap:1.75rem}
+  .hero__grid{grid-template-columns:1fr;gap:2rem}
+  .hero__stage{max-width:460px}
+  .mock--float{display:none}
+  .offer-grid,.build-grid,.steps{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
-  .hero{min-height:auto;padding:calc(var(--header-h) + 2.25rem) 0 3rem}
-  .offer-grid{grid-template-columns:1fr}
+  .hero{min-height:auto;align-items:flex-end;padding:calc(var(--header-h) + 2rem) 0 2.75rem}
+  .hero__stage{display:none}
+  .offer-grid,.build-grid,.steps{grid-template-columns:1fr}
   .about{grid-template-columns:1fr}
   .iq__row{grid-template-columns:1fr}
   .iq__actions .btn{width:100%}
@@ -195,12 +293,37 @@ footer{
 <main id="main">
   <section class="hero" aria-label="Introduction">
     <div class="hero__media" id="heroImg" role="img" aria-label="Aerial view of Lake Michigan shoreline near Traverse City"></div>
-    <div class="hero__content">
-      <div class="hero__brand">Solution Studio</div>
-      <h1 class="hero__title">We build the AI and software systems that grow your business.</h1>
-      <p class="hero__sub">Practical builds for founders and owners — from revenue workflows to field operations — led directly by Nick Perez.</p>
-      <div class="hero__actions">
-        <a class="btn btn-white" href="#contact">Let's Build Together</a>
+    <div class="hero__grid">
+      <div>
+        <div class="hero__brand">Solution Studio</div>
+        <h1 class="hero__title">We build the AI and software systems that grow your business.</h1>
+        <p class="hero__sub">Practical builds for founders and owners: revenue workflows, field operations, and custom software, led directly by Nick Perez.</p>
+        <div class="hero__actions">
+          <a class="btn btn-white" href="#contact">Let's Build Together</a>
+          <a class="btn btn-ghost" href="#build">See what we build</a>
+        </div>
+      </div>
+      <div class="hero__stage" aria-hidden="true">
+        <div class="mock">
+          <div class="mock__bar"><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span></div>
+          <div class="mock__body">
+            <div class="mock__row">
+              <div class="mock__card"><small>Pipeline</small><b>$8.4M</b><span>3.1× coverage</span></div>
+              <div class="mock__card"><small>Win rate</small><b>24%</b><span>+4 pts MoM</span></div>
+            </div>
+            <div class="mock__list">
+              <i>AI quote assist <em>Live</em></i>
+              <i>Owner dashboard <em>Synced</em></i>
+              <i>After-hours booking <em>On</em></i>
+            </div>
+          </div>
+        </div>
+        <div class="mock mock--float">
+          <div class="mock__bar"><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span></div>
+          <div class="mock__body">
+            <div class="mock__card"><small>Next action</small><b>Review draft reply</b><span>Human approval required</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -210,7 +333,7 @@ footer{
       <div class="head reveal">
         <div class="kick">What we offer</div>
         <h2 class="h2">Clear help for the work that matters.</h2>
-        <p class="lead">Pick the path that fits — or tell us the problem and we’ll recommend the right build.</p>
+        <p class="lead">Pick the path that fits, or tell us the problem and we will recommend the right build.</p>
       </div>
       <div class="offer-grid">
         <a class="offer reveal" href="/ai/">
@@ -228,20 +351,83 @@ footer{
         <a class="offer reveal" href="/nonprofitai/">
           <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2 4 4 0 017 2c0 5.5-7 10-7 10z"/></svg></div>
           <h3>For nonprofits</h3>
-          <p>Practical AI that frees staff time for the mission — not another tool stack.</p>
+          <p>Practical AI that frees staff time for the mission, not another tool stack.</p>
           <span>Explore →</span>
         </a>
         <a class="offer reveal" href="#contact">
           <div class="offer__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div>
           <h3>Custom builds</h3>
-          <p>Strategy, software, and fractional leadership when the problem doesn’t fit a template.</p>
+          <p>Strategy, software, and fractional leadership when the problem does not fit a template.</p>
           <span>Talk with Nick →</span>
         </a>
       </div>
     </div>
   </section>
 
-  <section class="sec sec--paper" id="how">
+  <section class="sec sec--paper" id="build">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="kick">What we build</div>
+        <h2 class="h2">Systems that look and feel production-ready.</h2>
+        <p class="lead">Representative interfaces shown with sample data. Every engagement is scoped to your operating problem.</p>
+      </div>
+      <div class="build-grid">
+        <article class="build reveal">
+          <div class="build__vis" aria-hidden="true">
+            <div class="build__panel">
+              <small>Executive overview</small>
+              <b>Revenue · margin · forecast</b>
+              <div class="build__bars">
+                <i style="--w:78%"></i>
+                <i style="--w:62%"></i>
+                <i style="--w:88%"></i>
+              </div>
+            </div>
+          </div>
+          <div class="build__copy">
+            <h3>Operating dashboards</h3>
+            <p>One live view for owners and leadership: pipeline, margin, and the moves that matter this week.</p>
+          </div>
+        </article>
+        <article class="build reveal">
+          <div class="build__vis" aria-hidden="true">
+            <div class="build__panel">
+              <small>Sales workspace</small>
+              <b>Account brief + draft quote</b>
+              <div class="build__chat" style="margin-top:.75rem">
+                <div class="build__bubble">Recommended package based on usage history.</div>
+                <div class="build__bubble me">Ready for human review.</div>
+              </div>
+            </div>
+          </div>
+          <div class="build__copy">
+            <h3>AI-assisted CRM workflows</h3>
+            <p>Research, recommendations, and drafts that stay inside your rules, with approval where it counts.</p>
+          </div>
+        </article>
+        <article class="build reveal">
+          <div class="build__vis" aria-hidden="true">
+            <div class="build__panel">
+              <small>Service workflow</small>
+              <b>Call → book → dispatch</b>
+              <div class="build__flow">
+                <span class="build__node">Inbound</span>
+                <span class="build__node hot">AI agent</span>
+                <span class="build__node">Calendar</span>
+                <span class="build__node">Crew brief</span>
+              </div>
+            </div>
+          </div>
+          <div class="build__copy">
+            <h3>Voice and booking agents</h3>
+            <p>After-hours and overflow coverage that books against real availability and hands off to a person when needed.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
     <div class="wrap">
       <div class="head reveal">
         <div class="kick">How we work</div>
@@ -251,7 +437,7 @@ footer{
         <div class="step reveal">
           <div class="step__n">1</div>
           <h3>Find the real constraint</h3>
-          <p>We start with the operating problem — not a product pitch.</p>
+          <p>We start with the operating problem, not a product pitch.</p>
         </div>
         <div class="step reveal">
           <div class="step__n">2</div>
@@ -267,24 +453,46 @@ footer{
     </div>
   </section>
 
+  <div class="cred" aria-label="Experience highlights">
+    <div class="cred__grid">
+      <div class="cred__item"><b>20+ years</b><span>Building revenue and growth systems</span></div>
+      <div class="cred__item"><b>Cross-functional</b><span>Sales, marketing, product, AI, and software</span></div>
+      <div class="cred__item"><b>Strategy through execution</b><span>From the initial decision through implementation</span></div>
+      <div class="cred__item"><b>Startup to enterprise</b><span>Experience across company stages</span></div>
+    </div>
+  </div>
+
   <section class="sec" id="about">
     <div class="wrap about">
       <div class="about__photo reveal" id="aboutImg" role="img" aria-label="Nick Perez, principal of Solution Studio"></div>
       <div class="reveal">
         <div class="kick">About</div>
         <h2 class="h2">Built by an operator.</h2>
-        <p>Solution Studio is the independent practice of Nick Perez — 20+ years connecting revenue, product, AI, and software for companies that need systems that actually work.</p>
+        <p>Solution Studio is the independent practice of Nick Perez. More than 20 years connecting revenue, product, AI, and software for companies that need systems that actually work, including startups, privately held businesses, healthcare organizations, and Fortune 500 brands.</p>
         <p>Every engagement is led directly by Nick. No handoff to a junior team.</p>
+        <div class="about__pts">
+          <span>Direct access to Nick</span>
+          <span>Strategy through implementation</span>
+          <span>Buy, build, integrate, or simplify</span>
+        </div>
         <a class="btn btn-dark" href="#contact">Let's Build Together</a>
       </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap reveal">
+      <h2 class="h2">Ready to fix the bottleneck?</h2>
+      <p>Tell us what is costing time or revenue. We will reply with a clear next step.</p>
+      <a class="btn btn-white" href="#contact">Let's Build Together</a>
     </div>
   </section>
 
   <section class="sec sec--dark" id="contact">
     <div class="wrap">
       <div class="kick reveal">Contact</div>
-      <h2 class="h2 reveal">Tell us what you’re trying to fix.</h2>
-      <p class="lead reveal">Share the problem. We’ll follow up with a clear next step.</p>
+      <h2 class="h2 reveal">Tell us what you are trying to fix.</h2>
+      <p class="lead reveal">Share the problem. We will follow up with a clear next step.</p>
       <form class="iq reveal" id="iqForm" novalidate>
         <div class="iq__fields">
           <div class="iq__row">
@@ -293,7 +501,7 @@ footer{
           </div>
           <div class="iq__row">
             <div><label for="iqEmail">Email</label><input id="iqEmail" name="email" type="email" autocomplete="email" required></div>
-            <div><label for="iqWhen">Approximate timing</label><select id="iqWhen" name="timing"><option>Ready now</option><option>Next 1–3 months</option><option>Later this year</option><option>Just exploring</option></select></div>
+            <div><label for="iqWhen">Approximate timing</label><select id="iqWhen" name="timing"><option>Ready now</option><option>Next 1-3 months</option><option>Later this year</option><option>Just exploring</option></select></div>
           </div>
           <div><label for="iqType">Type of engagement</label><select id="iqType" name="engagement"><option>Strategic advisory</option><option>AI or software build</option><option>Fractional leadership</option><option>Not sure yet</option></select></div>
           <div><label for="iqMsg">What are you trying to build or improve?</label><textarea id="iqMsg" name="message" rows="4"></textarea></div>
@@ -325,7 +533,7 @@ footer{
       <a href="mailto:hello@solutionstud.io">Email</a>
       <a href="/privacy/">Privacy</a>
     </div>
-    <div class="footer__legal">&copy; 2026 Solution Studio</div>
+    <div class="footer__legal">&copy; 2026 Solution Studio · Photo credits in assets/photos/ATTRIBUTION.txt</div>
   </div>
 </footer>
 
@@ -380,7 +588,7 @@ footer{
       try { data = await res.json(); } catch (_) {}
       if (!res.ok || (data && data.ok === false)) throw new Error((data && data.error) || 'Request failed');
       iqForm.classList.add('is-sent');
-      setIqStatus('Thanks — your note is in. Solution Studio will follow up by email.', 'ok');
+      setIqStatus('Thanks. Your note is in. Solution Studio will follow up by email.', 'ok');
       iqForm.reset();
     } catch (err) {
       setIqStatus('Something went wrong sending the form. Email hello@solutionstud.io and Solution Studio will pick it up.', 'err');

@@ -1,4 +1,4 @@
-/* Shared site chrome behavior — pairs with partials/site-nav.html */
+/* Shared site chrome behavior : pairs with partials/site-nav.html */
 (function () {
   const hdr = document.getElementById('siteHdr');
   const mnav = document.getElementById('siteMnav');
