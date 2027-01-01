@@ -32,7 +32,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
   padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(3rem,7vw,5rem);
   background:var(--paper);
 }
-.hero__inner{max-width:40rem}
+.hero__inner{/* full wrap width; constrain text below */}
+.hero__title,.hero__sub{max-width:34rem}
 .hero__title{
   font-size:clamp(2.35rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.04em;
   text-wrap:balance;margin:0;
